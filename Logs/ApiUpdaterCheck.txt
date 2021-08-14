@@ -1,0 +1,10 @@
+[api-updater (non-obsolete-error-filter)] 8/12/2021 9:03:03 AM : Starting /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 140.18ms
+moved types parse time: 141ms
+candidates parse time : 6ms
+C# parse time         : 803ms
+candidates check time : 316ms
+console write time    : 1ms
+
