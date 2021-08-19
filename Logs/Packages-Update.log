@@ -59,3 +59,11 @@ The following packages were added:
   com.unity.ext.nunit@1.0.6
   com.unity.purchasing@2.2.2
   com.unity.xr.legacyinputhelpers@2.1.7
+
+=== Tue Aug 17 19:38:45 2021
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.timeline from version 1.4.6 to 1.4.7
