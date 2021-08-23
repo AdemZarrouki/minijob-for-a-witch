@@ -2,7 +2,11 @@ Using pre-set license
 
  COMMAND LINE ARGUMENTS:
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MacOS/Unity
+=======
+/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MacOS/Unity
+>>>>>>> Stashed changes
 =======
 /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MacOS/Unity
 >>>>>>> Stashed changes
@@ -12,6 +16,7 @@ Using pre-set license
 -name
 AssetImportWorker0
 -projectPath
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 /Users/adem/Desktop/Minijob für eine Hexe/minijob-for-a-witch-main
 -logFile
@@ -63,6 +68,32 @@ Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Mon
 Mono config path = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/etc'
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56955
 >>>>>>> Stashed changes
+=======
+/Users/rasikakulkarni/Documents/GitHub/minijob-for-a-witch-11
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+51052
+Successfully changed project path to: /Users/rasikakulkarni/Documents/GitHub/minijob-for-a-witch-11
+/Users/rasikakulkarni/Documents/GitHub/minijob-for-a-witch-11
+Using Asset Import Pipeline V2.
+Refreshing native plugins compatible for Editor in 51.07 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.4f1 (0abb6314276a)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/rasikakulkarni/Documents/GitHub/minijob-for-a-witch-11/Assets
+GfxDevice: creating device client; threaded=0
+2021-08-23 22:02:52.531 Unity[20108:6327405] (null) preferred device: Apple M1 (high power)
+2021-08-23 22:02:52.531 Unity[20108:6327405] Metal devices available: 1
+2021-08-23 22:02:52.531 Unity[20108:6327405] 0: Apple M1 (high power)
+2021-08-23 22:02:52.532 Unity[20108:6327405] Using device Apple M1 (high power)
+Initializing Metal device caps: Apple M1
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56108
+>>>>>>> Stashed changes
 Begin MonoManager ReloadAssembly
 Error scanning for extension ivy.xml files: System.UnauthorizedAccessException: Access to the path '/Applications/Unity/Hub/Editor/2020.3.4f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten_Mac/node' is denied.
   at System.IO.__Error.WinIOError (System.Int32 errorCode, System.String maybeFullPath) [0x00129] in <695d1cc93cca45069c528c15c9fdd749>:0 
@@ -75,6 +106,7 @@ Error scanning for extension ivy.xml files: System.UnauthorizedAccessException: 
   at System.IO.Directory.GetFiles (System.String path, System.String searchPattern, System.IO.SearchOption searchOption) [0x00038] in <695d1cc93cca45069c528c15c9fdd749>:0 
   at UnityEditor.Modules.ModuleManager.LoadLegacyExtensionsFromIvyFiles () [0x000a5] in /Users/bokken/buildslave/unity/build/Editor/Mono/Modules/ModuleManager.cs:253 
 Registering precompiled unity dll's ...
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
@@ -90,11 +122,20 @@ Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Refreshing native plugins compatible for Editor in 41.74 ms, found 2 plugins.
 >>>>>>> Stashed changes
+=======
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.4f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.001690 seconds.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 38.33 ms, found 2 plugins.
+>>>>>>> Stashed changes
 Preloading 0 native plugins for Editor in 0.00 ms.
 Invoked RoslynAnalysisRunner static constructor.
 RoslynAnalysisRunner will not be running.
 RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 - Completed reload, in  1.657 seconds
 Platform modules already initialized, skipping
@@ -114,11 +155,22 @@ Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Refreshing native plugins compatible for Editor in 0.64 ms, found 2 plugins.
 >>>>>>> Stashed changes
+=======
+- Completed reload, in  2.069 seconds
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.003984 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+>>>>>>> Stashed changes
 Preloading 0 native plugins for Editor in 0.00 ms.
 Invoked RoslynAnalysisRunner static constructor.
 RoslynAnalysisRunner will not be running.
 RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 - Completed reload, in  2.438 seconds
 Platform modules already initialized, skipping
@@ -404,12 +456,121 @@ System memory in use after: 160.9 MB.
 
 Unloading 57 unused Assets to reduce memory usage. Loaded Objects now: 2454.
 Total: 5.300958 ms (FindLiveObjects: 0.217208 ms CreateObjectMapping: 0.055875 ms MarkObjects: 4.967917 ms  DeleteObjects: 0.059291 ms)
+=======
+- Completed reload, in  2.442 seconds
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launching external process: /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2047 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 160.3 MB.
+System memory in use after: 160.4 MB.
+
+Unloading 58 unused Assets to reduce memory usage. Loaded Objects now: 2451.
+Total: 4.486917 ms (FindLiveObjects: 0.169334 ms CreateObjectMapping: 0.041875 ms MarkObjects: 4.184500 ms  DeleteObjects: 0.090500 ms)
+>>>>>>> Stashed changes
 
 ========================================================================
 Received Import Request.
+  path: Assets/Readme.asset
+  artifactKey: Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Readme.asset using Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0efa254bd031a8eff1149ed94a3679f7') in 0.600152 seconds
+  Import took 0.603723 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 37.795937 seconds.
+  path: Assets/Creator Kit - RPG/idle_00.asset
+  artifactKey: Guid(38a12ae61f1154f458a6603f8556e47f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_00.asset using Guid(38a12ae61f1154f458a6603f8556e47f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12a9964f54aa8092060a706b12360847') in 0.397479 seconds
+  Import took 0.429773 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000330 seconds.
+  path: Assets/Creator Kit - RPG/idle_04.png
+  artifactKey: Guid(e20ba0863880242c4897ec54614bffff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_04.png using Guid(e20ba0863880242c4897ec54614bffff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ab2a48272cd9d740f7107e7561d7f20') in 0.524279 seconds
+  Import took 0.527048 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000187 seconds.
+  path: Assets/Creator Kit - RPG/idle_02.png
+  artifactKey: Guid(8d83a2028a63341b4b5cea2b53807ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_02.png using Guid(8d83a2028a63341b4b5cea2b53807ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c67d1aaeaa19804f50625ad2c741deaa') in 0.011531 seconds
+  Import took 0.014200 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000193 seconds.
+  path: Assets/Creator Kit - RPG/idle_00.png
+  artifactKey: Guid(f0b1e1c43b9ff4c2fab5faf31c466fe3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_00.png using Guid(f0b1e1c43b9ff4c2fab5faf31c466fe3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fade0611930260ce4ed993185f83426e') in 0.007345 seconds
+  Import took 0.009962 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000344 seconds.
+  path: Assets/Creator Kit - RPG/idle_03.png
+  artifactKey: Guid(a5cf36e425f1c438a927168c2568dabe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_03.png using Guid(a5cf36e425f1c438a927168c2568dabe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4032b4414928a736be41c77e014ea180') in 0.008389 seconds
+  Import took 0.011248 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000308 seconds.
+  path: Assets/Creator Kit - RPG/idle_01.png
+  artifactKey: Guid(4b60e3541aa1e4c5aa81eeb9ad180e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_01.png using Guid(4b60e3541aa1e4c5aa81eeb9ad180e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c4bd2f8ce6d9e175ff9d9c8cd40ce975') in 0.007430 seconds
+  Import took 0.010468 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.198178 seconds.
+  path: Assets/Creator Kit - RPG/Scenes
+  artifactKey: Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes using Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f873f4b682bab19894a05e499261307') in 0.000978 seconds
+  Import took 0.003983 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.033118 seconds.
+  path: Assets/Creator Kit - RPG/Scenes
+  artifactKey: Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes using Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f873f4b682bab19894a05e499261307') in 0.000631 seconds
+  Import took 0.003506 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.247454 seconds.
   path: Assets/Creator Kit - RPG/Scenes/First.unity
   artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+<<<<<<< Updated upstream
 Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe77f15b842d8047fd4c702f2ce64c31') in 0.020967 seconds
   Import took 0.024356 seconds .
+>>>>>>> Stashed changes
+=======
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe77f15b842d8047fd4c702f2ce64c31') in 0.001416 seconds
+  Import took 0.004603 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.004773 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe77f15b842d8047fd4c702f2ce64c31') in 0.001000 seconds
+  Import took 0.003671 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.956833 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '28f426b5e5c55bc4327a896c393d45ad') in 0.002920 seconds
+  Import took 0.019226 seconds .
 >>>>>>> Stashed changes
 
