@@ -6,9 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Creator Kit - RPG/Scenes/Menu.unity
-    guid: f77cdae477be1604d8fcc345017290e9
-  - enabled: 1
-    path: Assets/Creator Kit - RPG/Scenes/First.unity
-    guid: 94cc12f00d5da477294019c7bb39efa3
+    path: Assets/Creator Kit - RPG/Scenes/BlankScene 1.unity
+    guid: 30839d5427b684a809b3f13fa94e3b0c
   m_configObjects: {}
