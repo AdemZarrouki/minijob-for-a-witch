@@ -11,4 +11,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Creator Kit - RPG/Scenes/First.unity
     guid: 94cc12f00d5da477294019c7bb39efa3
+  - enabled: 1
+    path: Assets/Creator Kit - RPG/Scenes/Erfolgsmeldung.unity
+    guid: 02d8ee234b22890418cd8e2f45c1029c
+  - enabled: 1
+    path: Assets/Creator Kit - RPG/Scenes/Scheiternsmeldung.unity
+    guid: 6c5439b45f66d1d4ca0059b561ea1e0c
   m_configObjects: {}

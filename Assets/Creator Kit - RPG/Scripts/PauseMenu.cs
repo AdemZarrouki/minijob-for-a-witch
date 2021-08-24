@@ -48,5 +48,7 @@ public class PauseMenu : MonoBehaviour
 	public void First()
 	{
 		SceneManager.LoadScene(1);
+		Time.timeScale = 1;
 	}
+
 }
