@@ -181,7 +181,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: c1b94c93cb93f3c4e8c25762bd5e47ad, type: 3}
+    m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
     m_FontSize: 25
     m_FontStyle: 1
     m_BestFit: 0
@@ -153963,7 +153963,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[3].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -153973,7 +153973,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[5].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154028,7 +154028,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[16].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154043,7 +154043,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[19].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154063,7 +154063,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[23].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154113,7 +154113,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[33].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154133,7 +154133,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[37].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154208,7 +154208,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[52].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154228,12 +154228,12 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[56].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[57].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154263,7 +154263,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[63].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154278,7 +154278,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[66].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154293,7 +154293,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[69].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154328,7 +154328,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[76].second.m_AnimationSpeed
-      value: 3.0000002
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -154388,7 +154388,7 @@ PrefabInstance:
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
       propertyPath: m_AnimatedTiles.Array.data[88].second.m_AnimationSpeed
-      value: 3
+      value: 3.0000002
       objectReference: {fileID: 0}
     - target: {fileID: 6576607644387126882, guid: a6ecdc63374074e6eb42a738a5683a91,
         type: 3}
@@ -187656,7 +187656,7 @@ GameObject:
   - component: {fileID: 174720605}
   - component: {fileID: 174720604}
   m_Layer: 5
-  m_Name: Weiter (1)
+  m_Name: Restart
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -190281,7 +190281,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[1].text
-      value: Das Essen habe ich.Du findest sie links Recht von meiner Haus
+      value: Das Essen habe ich.Du findest sie rechts von meiner Haus.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[0].options.Array.size
@@ -190289,7 +190289,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[0].options.Array.data[0].text
-      value: Die Hexe hat mir die Aufgabe gegeben,Essen zu ihren Kindern zu bringen
+      value: Die Hexe hat mir die Aufgabe gegeben,Essen zu ihren Kindern zu bringen.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[0].options.Array.data[0].targetId
@@ -191918,25 +191918,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[1].text
-      value: Du bist der Auserwaehlte, du wurdest gerufen, um eine sehr wichtige
-        Aufgabe zu erfuellen
+      value: Du bist der Auserwaehlte.Du wurdest gerufen, um eine sehr wichtige Aufgabe
+        zu erfuellen.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[2].text
-      value: Ich bin der maechtigste Zauberer in diesem Wald. Ich habe dich gerufen
-        und Ich kann dir hier einen Mini-Job anbieten. Wenn du diesen Job annimmst,
+      value: Ich bin der maechtigste Zauberer in diesem Welt.Ich habe dich gerufen
+        und ich kann dir hier einen Mini-Job anbieten. Wenn du diesen Job annimmst,
         kannst du nach Abschluss des Jobs zu deiner urspruenglichen Welt zurueckkehren.
         Wenn du es nicht akzeptierst, musst du immer endlos hierher wandern.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[3].text
-      value: " Diese Entscheidung wird dich sehr kosten.Du wirst immer in dieser
-        magischen Welt bleiben.Ich gebe dir eine andere Chance und auch bisschen
-        Zeit.Komm zur\xFCck wenn du die Aufgaben machen willst"
+      value: ' Diese Entscheidung wird dich sehr kosten.Du wirst immer in dieser
+        magischen Welt bleiben.Ich gebe dir eine andere Chance.'
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[4].text
-      value: "Ich habe etwas f\xFCr Dich vorbereitet."
+      value: Ich habe etwas fuer dich vorbereitet.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[5].text
@@ -191945,7 +191944,7 @@ PrefabInstance:
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[6].text
       value: Dafuer brauchst du ein bisschen die Muehe geben und fuer mich arbeiten.
-        Sammele bitte 5 Aepfel in diesem Park.
+        Sammele bitte 5 Aepfel von dem Park.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[7].text
@@ -192019,7 +192018,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[0].options.Array.data[1].text
-      value: nein, wer bist du, wie bin ich hierher gekommen?
+      value: Nein.Wer bist du?Wie bin ich hier gekommen?
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[0].options.Array.data[2].text
@@ -192035,7 +192034,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[3].options.Array.data[0].text
-      value: Ok ich nehme die Arbeit an
+      value: Ohhh nein!Ich nehme dann die Arbeit an.
       objectReference: {fileID: 0}
     - target: {fileID: 353955888, guid: 74b5c6b26f0fc4028b9aac1a7a36767d, type: 3}
       propertyPath: items.Array.data[4].options.Array.data[0].text
@@ -193507,7 +193506,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   items:
   - id: 2.0
-    text: Oh, du hast das leckere Schwein mitgebracht, danke
+    text: Oh, du hast das leckere Schwein mitgebracht.Danke!
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
@@ -193519,7 +193518,7 @@ MonoBehaviour:
       enabled: 0
   - id: 2.1
     text: Das ist normal auf dieser Welt, am Ende gibt es keinen Unterschied zwischen
-      sprechendem Schwein oder nicht, sie sind alle lecker!
+      sprechendem Schwein oder nicht.Sie sind alle lecker!
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
@@ -193529,14 +193528,14 @@ MonoBehaviour:
       audio: {fileID: 0}
       targetId: 2.2
       enabled: 0
-    - text: Ich stimme dir nicht zu
+    - text: Ich stimme dir nicht zu.
       image: {fileID: 0}
       audio: {fileID: 0}
       targetId: 2.3
       enabled: 0
   - id: 2.2
-    text: Dieser Schwein hat einen besonderen Platz in meinem Herzen, er hat ziemlich
-      hart gearbeitet
+    text: Dieser Schwein hat einen besonderen Platz in meinem Herzen.Er hat ziemlich
+      hart gearbeitet.
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
@@ -193547,19 +193546,19 @@ MonoBehaviour:
       targetId: 2.5
       enabled: 0
   - id: 2.3
-    text: Oh, warum dann hast du ihn zu mir gebracht?
+    text: Warum hast du dann ihn zu mir gebracht?
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
     options:
-    - text: "Ich m\xF6chte in meine Welt zur\xFCckkehren"
+    - text: Ich moechte in meiner Welt zurueckkehren.
       image: {fileID: 0}
       audio: {fileID: 0}
       targetId: 2.4
       enabled: 0
   - id: 2.4
-    text: "Oh, ich verstehe, um in deine Welt zur\xFCckzukehren, gehst du gegen deinen
-      Glauben!"
+    text: Oh, ich verstehe, um in deine Welt zurueckzukehren, gehst du gegen deinen
+      Glauben!
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
@@ -193570,13 +193569,13 @@ MonoBehaviour:
       targetId: 2.2
       enabled: 0
   - id: 2.5
-    text: "Oh, du wirst es bald wissen! \xFCbrigens es ist Mittagszeit. M\xF6chtest
-      du mit mir das Schwein essen?"
+    text: Oh, du wirst es bald wissen! Uebrigens es ist Mittagszeit. Moechtest du
+      mit mir das Schwein essen?
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
     options:
-    - text: "Okay, Ich nehme nur ein kleines St\xFCck, weil ich hungrig bin"
+    - text: "Okay, Ich nehme nur ein kleines St\xFCck, weil ich sehr hungrig bin."
       image: {fileID: 0}
       audio: {fileID: 0}
       targetId: 2.8
@@ -193587,7 +193586,7 @@ MonoBehaviour:
       targetId: 2.6
       enabled: 0
   - id: 2.6
-    text: Oh, du musst etwas essen, du wirst an Hunger sterben
+    text: Oh, du musst etwas essen.Du wirst an Hunger sterben.
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
@@ -193604,8 +193603,8 @@ MonoBehaviour:
     quest: {fileID: 1249073353}
     options: []
   - id: 2.8
-    text: haha armes Kind, das Schweinefleisch wird dich auch in ein Schwein verwandeln,
-      du wirst meine naechste Mahlzeit sein
+    text: haha armes Kind.Das Schweinefleisch wird dich auch in ein Schwein verwandeln.Du
+      wirst meine naechste Mahlzeit sein.
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 366002733}
@@ -194411,7 +194410,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: c1b94c93cb93f3c4e8c25762bd5e47ad, type: 3}
+    m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
     m_FontSize: 25
     m_FontStyle: 1
     m_BestFit: 0
@@ -195118,12 +195117,12 @@ MonoBehaviour:
   items:
   - id: 1.6.2
     text: Immm.Jetzt habe ich kein Hunger.Deine zweite Aufgabe ist, Essen fuer meine
-      Kinder zu bringen !
+      Kinder zu bringen.
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 0}
     options:
-    - text: Was? Du hast Kinder?
+    - text: Was?Hast du Kinder?
       image: {fileID: 0}
       audio: {fileID: 0}
       targetId: 1.6.2.3
@@ -195141,7 +195140,7 @@ MonoBehaviour:
       enabled: 0
   - id: 1.6.2.4
     text: Du musst zu Bauernhof gehen und da findest du den Bauer.Frag ihm wo das
-      Essen ist und bring es zu mir damit ich es zu meiner Kindern geben kann
+      Essen ist und bring es zu mir damit ich es zu meiner Kindern geben kann.
     image: {fileID: 0}
     audio: {fileID: 0}
     quest: {fileID: 430114855}
@@ -195429,7 +195428,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: c1b94c93cb93f3c4e8c25762bd5e47ad, type: 3}
+    m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
     m_FontSize: 25
     m_FontStyle: 1
     m_BestFit: 0
@@ -196693,6 +196692,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Inventory
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950804947712027015, guid: 7c53998562858411aa85d8e0c4bc1333,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 2950804947712027015, guid: 7c53998562858411aa85d8e0c4bc1333,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.14
       objectReference: {fileID: 0}
     - target: {fileID: 2950804948344981805, guid: 7c53998562858411aa85d8e0c4bc1333,
         type: 3}
