@@ -2,6 +2,8 @@ using System.Collections.Generic;
 using RPGM.Core;
 using RPGM.UI;
 using UnityEngine;
+using System.Collections;
+using UnityEngine.SceneManagement;
 
 namespace RPGM.Gameplay
 {
@@ -102,6 +104,17 @@ namespace RPGM.Gameplay
                     }
                     break;
             }
+            if (title == "ErfolgQuest")
+            {
+                isFinished = true;
+                SceneManager.LoadScene(2);
+            }
+
+            if (title == "GameOverQuest")
+            {
+                isFinished = true;
+                SceneManager.LoadScene(3);
+            }
 
         }
 
@@ -152,6 +165,13 @@ namespace RPGM.Gameplay
                 clone.SetActive(true);
             }
             isFinished = true;
+            if (title == "ErfolgQuest") {
+                SceneManager.LoadScene(2);
+            }
+            if (title == "GameOverQuest")
+            {
+                SceneManager.LoadScene(3);
+            }
         }
 
     }

@@ -14,4 +14,8 @@ public class MainMenu : MonoBehaviour
         Debug.Log("Beenden!");
         Application.Quit();
     }
+    public void Menue(int index)
+    {
+        SceneManager.LoadScene(0);
+    }
 }
