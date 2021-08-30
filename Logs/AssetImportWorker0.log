@@ -336,3 +336,43 @@ System memory in use after: 176.8 MB.
 Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2479.
 Total: 4.024500 ms (FindLiveObjects: 0.168292 ms CreateObjectMapping: 0.041291 ms MarkObjects: 3.780375 ms  DeleteObjects: 0.033542 ms)
 
+========================================================================
+Received Import Request.
+  Time since last request: 2824.413268 seconds.
+  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials/TreeP.mat
+  artifactKey: Guid(e59890115a01c4e6da2deda52f5c6137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials/TreeP.mat using Guid(e59890115a01c4e6da2deda52f5c6137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48b3f162b0669f739745c4fa1a5cfdfc') in 0.727251 seconds
+  Import took 0.730822 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1166.314759 seconds.
+  path: Assets/Creator Kit - RPG/Art/Sprites/Characters/rope.png
+  artifactKey: Guid(e4b03efa568b64fe8a2d3b5032df4b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/Sprites/Characters/rope.png using Guid(e4b03efa568b64fe8a2d3b5032df4b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd8070c2c2b5c82a57b83ab81b0be8cb') in 0.063313 seconds
+  Import took 0.066616 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.003214 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.244 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 181.6 MB.
+System memory in use after: 181.6 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2519.
+Total: 4.092708 ms (FindLiveObjects: 0.157042 ms CreateObjectMapping: 0.040916 ms MarkObjects: 3.867250 ms  DeleteObjects: 0.026291 ms)
+
