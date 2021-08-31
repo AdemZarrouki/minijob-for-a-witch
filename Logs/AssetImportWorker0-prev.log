@@ -1,306 +1,174 @@
 Using pre-set license
 
  COMMAND LINE ARGUMENTS:
-/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MacOS/Unity
+/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MacOS/Unity
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker0
 -projectPath
-/Users/adem/Desktop/untitled folder/minijob-for-a-witch
+/Users/rasikakulkarni/Desktop/minijob-for-a-witch
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-58246
-Successfully changed project path to: /Users/adem/Desktop/untitled folder/minijob-for-a-witch
-/Users/adem/Desktop/untitled folder/minijob-for-a-witch
+57288
+Successfully changed project path to: /Users/rasikakulkarni/Desktop/minijob-for-a-witch
+/Users/rasikakulkarni/Desktop/minijob-for-a-witch
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 47.49 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 47.10 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Initialize engine version: 2020.3.2f1 (8fd9074bf66c)
-[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path /Users/adem/Desktop/untitled folder/minijob-for-a-witch/Assets
+Initialize engine version: 2020.3.4f1 (0abb6314276a)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/rasikakulkarni/Desktop/minijob-for-a-witch/Assets
 GfxDevice: creating device client; threaded=0
-2021-08-27 22:28:27.338 Unity[11878:684909] (null) preferred device: Apple M1 (high power)
-2021-08-27 22:28:27.338 Unity[11878:684909] Metal devices available: 1
-2021-08-27 22:28:27.339 Unity[11878:684909] 0: Apple M1 (high power)
-2021-08-27 22:28:27.339 Unity[11878:684909] Using device Apple M1 (high power)
+2021-08-31 11:28:47.490 Unity[75709:7430991] (null) preferred device: Apple M1 (high power)
+2021-08-31 11:28:47.490 Unity[75709:7430991] Metal devices available: 1
+2021-08-31 11:28:47.490 Unity[75709:7430991] 0: Apple M1 (high power)
+2021-08-31 11:28:47.490 Unity[75709:7430991] Using device Apple M1 (high power)
 Initializing Metal device caps: Apple M1
 Initialize mono
-Mono path[0] = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Managed'
-Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit'
-Mono config path = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56878
+Mono path[0] = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = '/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56709
 Begin MonoManager ReloadAssembly
+Error scanning for extension ivy.xml files: System.UnauthorizedAccessException: Access to the path '/Applications/Unity/Hub/Editor/2020.3.4f1/PlaybackEngines/WebGLSupport/BuildTools/Emscripten_Mac/node' is denied.
+  at System.IO.__Error.WinIOError (System.Int32 errorCode, System.String maybeFullPath) [0x00129] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.FileSystemEnumerableIterator`1[TSource].HandleError (System.Int32 hr, System.String path) [0x00006] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.FileSystemEnumerableIterator`1[TSource].AddSearchableDirsToStack (System.IO.Directory+SearchData localSearchData) [0x00053] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.FileSystemEnumerableIterator`1[TSource].MoveNext () [0x0008e] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00077] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.Directory.InternalGetFileDirectoryNames (System.String path, System.String userPathOriginal, System.String searchPattern, System.Boolean includeFiles, System.Boolean includeDirs, System.IO.SearchOption searchOption, System.Boolean checkHost) [0x0000f] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.Directory.InternalGetFiles (System.String path, System.String searchPattern, System.IO.SearchOption searchOption) [0x00000] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at System.IO.Directory.GetFiles (System.String path, System.String searchPattern, System.IO.SearchOption searchOption) [0x00038] in <695d1cc93cca45069c528c15c9fdd749>:0 
+  at UnityEditor.Modules.ModuleManager.LoadLegacyExtensionsFromIvyFiles () [0x000a5] in /Users/bokken/buildslave/unity/build/Editor/Mono/Modules/ModuleManager.cs:253 
 Registering precompiled unity dll's ...
-Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
-Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Registered in 0.000479 seconds.
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.4f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.001665 seconds.
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 42.39 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 36.77 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.625 seconds
+- Completed reload, in  2.069 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.002836 seconds.
+Registered in 0.004790 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.58 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 0.59 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.370 seconds
+- Completed reload, in  2.320 seconds
 Platform modules already initialized, skipping
 ========================================================================
 Worker process is ready to serve import requests
-Launching external process: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Tools/UnityShaderCompiler
-Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
-Refreshing native plugins compatible for Editor in 0.55 ms, found 2 plugins.
+Launching external process: /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.52 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2047 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 160.5 MB.
-System memory in use after: 160.6 MB.
+Unloading 1937 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 152.7 MB.
+System memory in use after: 152.8 MB.
 
-Unloading 57 unused Assets to reduce memory usage. Loaded Objects now: 2453.
-Total: 4.070333 ms (FindLiveObjects: 0.193792 ms CreateObjectMapping: 0.041500 ms MarkObjects: 3.803041 ms  DeleteObjects: 0.030916 ms)
-
-========================================================================
-Received Import Request.
-  path: Assets/Creator Kit - RPG/Prefabs/UI Camera.prefab
-  artifactKey: Guid(fb58dc84dca7b49f99bde3835c80609b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/UI Camera.prefab using Guid(fb58dc84dca7b49f99bde3835c80609b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '474c28243aeeab36fec34993025faf55') in 0.632044 seconds
-  Import took 0.635357 seconds .
+Unloading 58 unused Assets to reduce memory usage. Loaded Objects now: 2341.
+Total: 4.500958 ms (FindLiveObjects: 0.140459 ms CreateObjectMapping: 0.039500 ms MarkObjects: 4.238417 ms  DeleteObjects: 0.081541 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000271 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Gras.prefab
-  artifactKey: Guid(2d3fb5c8a2ec74573beb18ba7eceebc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Gras.prefab using Guid(2d3fb5c8a2ec74573beb18ba7eceebc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c547462738e7d09b021c4bf9fcc01aa7') in 0.005630 seconds
-  Import took 0.008805 seconds .
+  path: Assets/Readme.asset
+  artifactKey: Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Readme.asset using Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0efa254bd031a8eff1149ed94a3679f7') in 0.475858 seconds
+  Import took 0.478654 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000228 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Main Camera.prefab
-  artifactKey: Guid(1c14ebde4b5e54881a67b686f46e6b1d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Main Camera.prefab using Guid(1c14ebde4b5e54881a67b686f46e6b1d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '56669503100a171dfbb24edb49202bd9') in 0.003458 seconds
-  Import took 0.006287 seconds .
+  Time since last request: 18.754621 seconds.
+  path: Assets/Creator Kit - RPG/idle_00.asset
+  artifactKey: Guid(38a12ae61f1154f458a6603f8556e47f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_00.asset using Guid(38a12ae61f1154f458a6603f8556e47f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12a9964f54aa8092060a706b12360847') in 0.206568 seconds
+  Import took 0.209274 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000178 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Tilemaps.prefab
-  artifactKey: Guid(a6ecdc63374074e6eb42a738a5683a91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Tilemaps.prefab using Guid(a6ecdc63374074e6eb42a738a5683a91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7e950a14fb0023337a572b72593df77') in 0.002325 seconds
-  Import took 0.004632 seconds .
+  Time since last request: 0.000309 seconds.
+  path: Assets/Creator Kit - RPG/idle_04.png
+  artifactKey: Guid(e20ba0863880242c4897ec54614bffff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_04.png using Guid(e20ba0863880242c4897ec54614bffff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ab2a48272cd9d740f7107e7561d7f20') in 0.545802 seconds
+  Import took 0.548223 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000238 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Grid.prefab
-  artifactKey: Guid(9cfc23e1a92d54df288065697ba3e2f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Grid.prefab using Guid(9cfc23e1a92d54df288065697ba3e2f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea958c325562c5093787af3d92134d04') in 0.003438 seconds
-  Import took 0.006323 seconds .
+  Time since last request: 0.000220 seconds.
+  path: Assets/Creator Kit - RPG/idle_02.png
+  artifactKey: Guid(8d83a2028a63341b4b5cea2b53807ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_02.png using Guid(8d83a2028a63341b4b5cea2b53807ae7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c67d1aaeaa19804f50625ad2c741deaa') in 0.011738 seconds
+  Import took 0.014049 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000239 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Controllers.prefab
-  artifactKey: Guid(d96c0846c7d644f72bfbf301de1def5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Controllers.prefab using Guid(d96c0846c7d644f72bfbf301de1def5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '099c1f263cad337f4ab3490ef37096d7') in 0.014841 seconds
-  Import took 0.017367 seconds .
+  Time since last request: 0.000247 seconds.
+  path: Assets/Creator Kit - RPG/violet-purple-tree-leaf-plant-qSa3HpKp_t.jpeg
+  artifactKey: Guid(b63191036c2714a15bcfe74be22dcf87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/violet-purple-tree-leaf-plant-qSa3HpKp_t.jpeg using Guid(b63191036c2714a15bcfe74be22dcf87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2498721917d96d1856eda0852e8dfac4') in 0.427292 seconds
+  Import took 0.429450 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000242 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/DialogController.prefab
-  artifactKey: Guid(ab3f7178010354d87a5016c7d6b23a5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/DialogController.prefab using Guid(ab3f7178010354d87a5016c7d6b23a5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e150b8eaa1ac552799a5e0f8e221d06d') in 0.184203 seconds
-  Import took 0.186790 seconds .
+  Time since last request: 0.000248 seconds.
+  path: Assets/Creator Kit - RPG/idle_00.png
+  artifactKey: Guid(f0b1e1c43b9ff4c2fab5faf31c466fe3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_00.png using Guid(f0b1e1c43b9ff4c2fab5faf31c466fe3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88b50d300c3b39bd2d5bc10ed4b86e89') in 0.006818 seconds
+  Import took 0.009051 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000200 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/HouseOpenDoor.prefab
-  artifactKey: Guid(8d9e5ee92a6bccc4892e3ebb23cc4766) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/HouseOpenDoor.prefab using Guid(8d9e5ee92a6bccc4892e3ebb23cc4766) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1721be4e69ebf35050b980e35a38a028') in 0.010824 seconds
-  Import took 0.013381 seconds .
+  Time since last request: 0.000207 seconds.
+  path: Assets/Creator Kit - RPG/idle_03.png
+  artifactKey: Guid(a5cf36e425f1c438a927168c2568dabe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_03.png using Guid(a5cf36e425f1c438a927168c2568dabe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4032b4414928a736be41c77e014ea180') in 0.006738 seconds
+  Import took 0.009076 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000312 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/Inventory.prefab
-  artifactKey: Guid(7c53998562858411aa85d8e0c4bc1333) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/Inventory.prefab using Guid(7c53998562858411aa85d8e0c4bc1333) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'deff774d41cf4c7fe75dce6bc5c6a4de') in 0.017624 seconds
-  Import took 0.020203 seconds .
+  Time since last request: 0.000276 seconds.
+  path: Assets/Creator Kit - RPG/idle_01.png
+  artifactKey: Guid(4b60e3541aa1e4c5aa81eeb9ad180e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/idle_01.png using Guid(4b60e3541aa1e4c5aa81eeb9ad180e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2d1f0e0fbd0b45c4758ccf7d74a206fb') in 0.006687 seconds
+  Import took 0.008869 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000281 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/InventoryDialog.prefab
-  artifactKey: Guid(9c7cbb01d716340ab97a9c902e59ccee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/InventoryDialog.prefab using Guid(9c7cbb01d716340ab97a9c902e59ccee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0bfcd35229db8a7a6d375010071aa196') in 0.015917 seconds
-  Import took 0.018329 seconds .
+  Time since last request: 5.379323 seconds.
+  path: Assets/Creator Kit - RPG/Scenes
+  artifactKey: Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes using Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f873f4b682bab19894a05e499261307') in 0.000809 seconds
+  Import took 0.004979 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000371 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/HouseRoof.prefab
-  artifactKey: Guid(4ca9604554bc54f608984cba5088222e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/HouseRoof.prefab using Guid(4ca9604554bc54f608984cba5088222e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0af1c74d771c57fdfd2844c50ad29844') in 0.006202 seconds
-  Import took 0.008610 seconds .
+  Time since last request: 0.046540 seconds.
+  path: Assets/Creator Kit - RPG/Scenes
+  artifactKey: Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes using Guid(ea5d6fea1f9f4414aadc22fdbc51cc81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f873f4b682bab19894a05e499261307') in 0.000622 seconds
+  Import took 0.003495 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000194 seconds.
-  path: Assets/Creator Kit - RPG/Prefabs/HouseChimney.prefab
-  artifactKey: Guid(4d6bc847403394c328ca695ffeb4a209) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Prefabs/HouseChimney.prefab using Guid(4d6bc847403394c328ca695ffeb4a209) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c08ab3e5b95f94b8fafc304506ed04a') in 0.005900 seconds
-  Import took 0.008348 seconds .
+  Time since last request: 1.627495 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e47ad3faf13e27ee61ba33c0e8db0334') in 0.001612 seconds
+  Import took 0.004562 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 4.018418 seconds.
-  path: Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3
-  artifactKey: Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3 using Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed5af24a6c249336e36c8007e48241f7') in 0.496144 seconds
-  Import took 0.500205 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.543316 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/InventoryItem.prefab
-  artifactKey: Guid(2a657642475934620a07fd2e829b35d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/InventoryItem.prefab using Guid(2a657642475934620a07fd2e829b35d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1d2a777a93bb200484378d1c3fadc33') in 0.022333 seconds
-  Import took 0.027540 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000272 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/StoryItem.prefab
-  artifactKey: Guid(c14338f3a43e548bd89e6e11c7bcb803) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/StoryItem.prefab using Guid(c14338f3a43e548bd89e6e11c7bcb803) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c39f86551efc9a29d6f9ff1f5f420170') in 0.007793 seconds
-  Import took 0.010967 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000344 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/NPC.prefab
-  artifactKey: Guid(74b5c6b26f0fc4028b9aac1a7a36767d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/NPC.prefab using Guid(74b5c6b26f0fc4028b9aac1a7a36767d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '05bda1735c9aecc11fc2c24fb6a1a02b') in 0.025416 seconds
-  Import took 0.028519 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 8.628221 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-0.png
-  artifactKey: Guid(df15ecb812fec47eeae2a3f9fd94b44c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-0.png using Guid(df15ecb812fec47eeae2a3f9fd94b44c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '03539714ce23d35f6cae6af9afb4609e') in 0.382162 seconds
-  Import took 0.385207 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000236 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-3.png
-  artifactKey: Guid(e074fa54e932c4ef0935444fd6617158) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-3.png using Guid(e074fa54e932c4ef0935444fd6617158) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c5cf8c0aaa82054c1f9176cd5a24050c') in 0.009798 seconds
-  Import took 0.012446 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000182 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-1.png
-  artifactKey: Guid(bdd30be6542be423fb5743453de92faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-1.png using Guid(bdd30be6542be423fb5743453de92faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a18d4e491c2b67f58d28b81ea1b57734') in 0.007154 seconds
-  Import took 0.009915 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000236 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-2.png
-  artifactKey: Guid(06b38fdcb061546f2b320a4f8a75ad87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/mio static.gif 17-48-27-144-2.png using Guid(06b38fdcb061546f2b320a4f8a75ad87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eb307633d83ce07539b7b88593c9c9ae') in 0.006857 seconds
-  Import took 0.009291 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 225.956378 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/hexe1.png
-  artifactKey: Guid(396af3feb430442a2b4e949cf9ce747a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/hexe1.png using Guid(396af3feb430442a2b4e949cf9ce747a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39845a0b741cc7f1339028c8210d72bb') in 0.007709 seconds
-  Import took 0.010532 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000310 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/hexe3.png
-  artifactKey: Guid(c31e9688a8be74b338238c6a1358404e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/hexe3.png using Guid(c31e9688a8be74b338238c6a1358404e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b059dcbc994dec03e7abb51d24efc0a9') in 0.006175 seconds
-  Import took 0.008645 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000273 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/hexe2.png
-  artifactKey: Guid(3df5548421c934f38bad60eedff0b1a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/hexe2.png using Guid(3df5548421c934f38bad60eedff0b1a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2956f84d5edf98e5ac276a649f500fad') in 0.006223 seconds
-  Import took 0.008690 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000235 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/hexe4.png
-  artifactKey: Guid(e9c200e44ce484b569906947b6697c4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/hexe4.png using Guid(e9c200e44ce484b569906947b6697c4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e7d335817c48bab09e4f76027af3d2e9') in 0.005735 seconds
-  Import took 0.008051 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000226 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/hexe1.png
-  artifactKey: Guid(396af3feb430442a2b4e949cf9ce747a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/hexe1.png using Guid(396af3feb430442a2b4e949cf9ce747a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39845a0b741cc7f1339028c8210d72bb') in 0.005590 seconds
-  Import took 0.007720 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 394.924216 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/NPC Collection.controller
-  artifactKey: Guid(5e08d6311cbf443698bcc83bfd8c074b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/NPC Collection.controller using Guid(5e08d6311cbf443698bcc83bfd8c074b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a2709d6ddfedd3e2fa2d5ca7dcb64e4') in 0.161051 seconds
-  Import took 0.164949 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 10.732544 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Hexe(new).anim
-  artifactKey: Guid(720dae0b89432436c88dcdef22488bb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Hexe(new).anim using Guid(720dae0b89432436c88dcdef22488bb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3b11df7abc14d69901089767dfdd42c') in 0.082975 seconds
-  Import took 0.085796 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 24.067844 seconds.
-  path: Assets/Creator Kit - RPG/Art/Animators/Thief-Override.overrideController
-  artifactKey: Guid(7bfb43d7068f94aff8f20e9a7916bee6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Animators/Thief-Override.overrideController using Guid(7bfb43d7068f94aff8f20e9a7916bee6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c5dac319a23375b48863d99c3ca94420') in 0.098912 seconds
-  Import took 0.102443 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 43.289229 seconds.
-  path: Assets/Creator Kit - RPG/Gameplay Prefabs
-  artifactKey: Guid(107c233aa6c7b4e66ade004f1cfefa64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Gameplay Prefabs using Guid(107c233aa6c7b4e66ade004f1cfefa64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f2a55e6f62868e1bdf405bc372b7fd0') in 0.003879 seconds
-  Import took 0.006543 seconds .
+  Time since last request: 0.005486 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e47ad3faf13e27ee61ba33c0e8db0334') in 0.000966 seconds
+  Import took 0.003350 seconds .
 

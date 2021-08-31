@@ -58,3 +58,23 @@ C# parse time         : 741ms
 candidates check time : 318ms
 console write time    : 4ms
 
+[api-updater (non-obsolete-error-filter)] 8/31/2021 11:27:48 AM : Starting /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 136.254ms
+moved types parse time: 160ms
+candidates parse time : 8ms
+C# parse time         : 787ms
+candidates check time : 287ms
+console write time    : 1ms
+
+[api-updater (non-obsolete-error-filter)] 8/31/2021 11:33:22 AM : Starting /Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 131.465ms
+moved types parse time: 145ms
+candidates parse time : 5ms
+C# parse time         : 769ms
+candidates check time : 392ms
+console write time    : 2ms
+

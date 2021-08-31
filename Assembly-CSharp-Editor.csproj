@@ -11,7 +11,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{512A1A49-A477-4F56-1AAA-151A456B0601}</ProjectGuid>
+    <ProjectGuid>{F298420B-5450-836E-EC6E-7657C5E0C8C3}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp-Editor</AssemblyName>
@@ -47,30 +47,30 @@
     <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
   </PropertyGroup>
   <ItemGroup>
-     <Compile Include="Assets\Creator Kit - RPG\Cutscene\Editor\CutsceneEventDrawer.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Coordinate Brush\Scripts\Editor\CoordinateBrush.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Rule Tile\Scripts\Editor\CustomRuleTileMenu.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\ConversationPieceDrawer.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Rule Tile\Scripts\Editor\RuleTileEditor.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Cutscene\Editor\CutsceneEditor.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\InventoryItemSearchDialog.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\GameObject Brush\Scripts\Editor\GameObjectBrush.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Prefab Brush\Scripts\Editor\PrefabBrush.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Isometric Rule Tile\Editor\IsometricRuleTileEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\StoryItemSearchDialog.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Random Brush\Scripts\Editor\RandomBrush.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Rule Tile\Scripts\Editor\CustomRuleTileMenu.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\ConversationPieceDrawer.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\SceneContext.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Rule Tile\Scripts\Editor\RuleTileEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Cutscene\Editor\CutsceneEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Tint Brush\Scripts\Editor\TintBrush.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Rule Override Tile\Scripts\Editor\RuleOverrideTileEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\InventoryItemSearchDialog.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\StoryItemEditor.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\MechanicsGizmos.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Tint Brush Smooth\Scripts\Editor\TintBrushSmooth.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Group Brush\Scripts\Editor\GroupBrush.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Cutscene\Editor\CutsceneEventDrawer.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Tint Brush\Scripts\Editor\TintBrush.cs" />
      <Compile Include="Assets\TutorialInfo\Scripts\Editor\ReadmeEditor.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Hexagonal Rule Tile\Editor\HexagonalRuleTileEditor.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Editor\ConversationPieceDialog.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\StoryItemEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\ConversationScriptEditor.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Editor\MechanicsGizmos.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Group Brush\Scripts\Editor\GroupBrush.cs" />
-     <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Tint Brush Smooth\Scripts\Editor\TintBrushSmooth.cs" />
      <Compile Include="Assets\Creator Kit - RPG\Scripts\Tiles\Brushes\Line Brush\Scripts\Editor\LineBrush.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\StoryItemSearchDialog.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\SceneContext.cs" />
+     <Compile Include="Assets\Creator Kit - RPG\Editor\ConversationScriptEditor.cs" />
  <Reference Include="UnityEngine">
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
  </Reference>
@@ -303,19 +303,28 @@
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll</HintPath>
  </Reference>
  <Reference Include="Unity.Analytics.StandardEvents">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/PackageCache/com.unity.analytics@3.5.3/AnalyticsStandardEvents/Unity.Analytics.StandardEvents.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.analytics@3.5.3/AnalyticsStandardEvents/Unity.Analytics.StandardEvents.dll</HintPath>
  </Reference>
- <Reference Include="Unity.Analytics.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/PackageCache/com.unity.analytics@3.5.3/Unity.Analytics.Editor.dll</HintPath>
- </Reference>
- <Reference Include="Unity.Analytics.Tracker">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/PackageCache/com.unity.analytics@3.5.3/Unity.Analytics.Tracker.dll</HintPath>
+ <Reference Include="log4netPlastic">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.collab-proxy@1.7.1/Lib/Editor/PlasticSCM/log4netPlastic.dll</HintPath>
  </Reference>
  <Reference Include="Newtonsoft.Json">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/PackageCache/com.unity.nuget.newtonsoft-json@2.0.0/Runtime/Newtonsoft.Json.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.nuget.newtonsoft-json@2.0.0/Runtime/Newtonsoft.Json.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Analytics.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.analytics@3.5.3/Unity.Analytics.Editor.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Plastic.Antlr3.Runtime">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.collab-proxy@1.7.1/Lib/Editor/PlasticSCM/Unity.Plastic.Antlr3.Runtime.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Analytics.Tracker">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.analytics@3.5.3/Unity.Analytics.Tracker.dll</HintPath>
+ </Reference>
+ <Reference Include="unityplastic">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.collab-proxy@1.7.1/Lib/Editor/PlasticSCM/unityplastic.dll</HintPath>
  </Reference>
  <Reference Include="nunit.framework">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/PackageCache/com.unity.ext.nunit@1.0.6/net35/unity-custom/nunit.framework.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/PackageCache/com.unity.ext.nunit@1.0.6/net35/unity-custom/nunit.framework.dll</HintPath>
  </Reference>
  <Reference Include="mscorlib">
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/4.7.1-api/mscorlib.dll</HintPath>
@@ -662,52 +671,100 @@
  <Reference Include="netstandard">
  <HintPath>/Applications/Unity/Hub/Editor/2020.3.4f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/netstandard.dll</HintPath>
  </Reference>
+ <Reference Include="UnityEngine.TestRunner">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.TestRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEditor.TestRunner">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEditor.TestRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="Purchasing.Common">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Purchasing.Common.dll</HintPath>
+ </Reference>
  <Reference Include="Unity.VSCode.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.VSCode.Editor.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.VSCode.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Unity.2D.PixelPerfect">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.2D.PixelPerfect.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.2D.PixelPerfect.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Purchasing.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.VisualStudio.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.VisualStudio.Editor.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Timeline">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.Timeline.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing.SecurityStub">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Purchasing.SecurityStub.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Advertisements">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Advertisements.dll</HintPath>
  </Reference>
  <Reference Include="Unity.2D.Tilemap.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.2D.Tilemap.Editor.dll</HintPath>
- </Reference>
- <Reference Include="UnityEngine.XR.LegacyInputHelpers">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
- </Reference>
- <Reference Include="Unity.2D.PixelPerfect.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.2D.PixelPerfect.Editor.dll</HintPath>
- </Reference>
- <Reference Include="UnityEditor.XR.LegacyInputHelpers">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEditor.XR.LegacyInputHelpers.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.2D.Tilemap.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Unity.2D.Sprite.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.2D.Sprite.Editor.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.2D.Sprite.Editor.dll</HintPath>
  </Reference>
  <Reference Include="UnityEditor.UI">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEditor.UI.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEditor.UI.dll</HintPath>
  </Reference>
- <Reference Include="UnityEditor.SpatialTracking">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEditor.SpatialTracking.dll</HintPath>
+ <Reference Include="Unity.PlasticSCM.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Unity.Rider.Editor">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.Rider.Editor.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.Rider.Editor.dll</HintPath>
  </Reference>
  <Reference Include="Analytics">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Analytics.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Analytics.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.SpatialTracking">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEngine.SpatialTracking.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.SpatialTracking.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.UI">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/UnityEngine.UI.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.UI.dll</HintPath>
  </Reference>
  <Reference Include="Unity.Analytics.DataPrivacy">
- <HintPath>/Users/rasikakulkarni/Downloads/minijob-for-a-witch-main/Library/ScriptAssemblies/Unity.Analytics.DataPrivacy.dll</HintPath>
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.Analytics.DataPrivacy.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing.SecurityCore">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Purchasing.SecurityCore.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing.Codeless">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Purchasing.Codeless.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.XR.LegacyInputHelpers">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.2D.PixelPerfect.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.2D.PixelPerfect.Editor.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Timeline.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/Unity.Timeline.Editor.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Purchasing.Stores">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Purchasing.Stores.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEditor.XR.LegacyInputHelpers">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEditor.XR.LegacyInputHelpers.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Monetization">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Monetization.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEditor.Purchasing">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEditor.Purchasing.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEditor.SpatialTracking">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEditor.SpatialTracking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Advertisements.Editor">
+ <HintPath>/Users/rasikakulkarni/Desktop/minijob-for-a-witch/Library/ScriptAssemblies/UnityEngine.Advertisements.Editor.dll</HintPath>
  </Reference>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Assembly-CSharp.csproj">
-      <Project>{D0A89386-45E5-135F-243E-461EB24A06CF}</Project>
+      <Project>{A0DE5A57-6E4B-A85F-17C1-C23CD5F06B33}</Project>
       <Name>Assembly-CSharp</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
