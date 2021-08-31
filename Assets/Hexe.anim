@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Hexe(new)
+  m_Name: Hexe
   serializedVersion: 6
   m_Legacy: 0
   m_Compressed: 0
@@ -20,13 +20,13 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 396af3feb430442a2b4e949cf9ce747a, type: 3}
+      value: {fileID: 21300000, guid: ed707fb10038a47c6a839315fd47418e, type: 3}
     - time: 0.083333336
-      value: {fileID: 21300000, guid: 3df5548421c934f38bad60eedff0b1a4, type: 3}
+      value: {fileID: 21300000, guid: 2e2455914ec304290a2a56909707846d, type: 3}
     - time: 0.16666667
-      value: {fileID: 21300000, guid: c31e9688a8be74b338238c6a1358404e, type: 3}
+      value: {fileID: 21300000, guid: 5ec4f46e0cd584a009351624c74567ba, type: 3}
     - time: 0.25
-      value: {fileID: 21300000, guid: e9c200e44ce484b569906947b6697c4e, type: 3}
+      value: {fileID: 21300000, guid: d87e413565a8844cebd18729528b3fc6, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -46,10 +46,10 @@ AnimationClip:
       customType: 23
       isPPtrCurve: 1
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 396af3feb430442a2b4e949cf9ce747a, type: 3}
-    - {fileID: 21300000, guid: 3df5548421c934f38bad60eedff0b1a4, type: 3}
-    - {fileID: 21300000, guid: c31e9688a8be74b338238c6a1358404e, type: 3}
-    - {fileID: 21300000, guid: e9c200e44ce484b569906947b6697c4e, type: 3}
+    - {fileID: 21300000, guid: ed707fb10038a47c6a839315fd47418e, type: 3}
+    - {fileID: 21300000, guid: 2e2455914ec304290a2a56909707846d, type: 3}
+    - {fileID: 21300000, guid: 5ec4f46e0cd584a009351624c74567ba, type: 3}
+    - {fileID: 21300000, guid: d87e413565a8844cebd18729528b3fc6, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
