@@ -12,310 +12,43 @@ AssetImportWorker0
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-49424
+49314
 Successfully changed project path to: /Users/adem/Desktop/untitled folder/minijob-for-a-witch
 /Users/adem/Desktop/untitled folder/minijob-for-a-witch
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 40.72 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 45.74 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.2f1 (8fd9074bf66c)
 [Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path /Users/adem/Desktop/untitled folder/minijob-for-a-witch/Assets
 GfxDevice: creating device client; threaded=0
-2021-08-30 16:51:47.371 Unity[49763:263403] (null) preferred device: Apple M1 (high power)
-2021-08-30 16:51:47.371 Unity[49763:263403] Metal devices available: 1
-2021-08-30 16:51:47.371 Unity[49763:263403] 0: Apple M1 (high power)
-2021-08-30 16:51:47.372 Unity[49763:263403] Using device Apple M1 (high power)
+2021-08-31 10:58:10.214 Unity[20787:111843] (null) preferred device: Apple M1 (high power)
+2021-08-31 10:58:10.214 Unity[20787:111843] Metal devices available: 1
+2021-08-31 10:58:10.214 Unity[20787:111843] 0: Apple M1 (high power)
+2021-08-31 10:58:10.215 Unity[20787:111843] Using device Apple M1 (high power)
 Initializing Metal device caps: Apple M1
 Initialize mono
 Mono path[0] = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Managed'
 Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = '/Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56763
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56787
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Registered in 0.000476 seconds.
+Registered in 0.000460 seconds.
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 42.23 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 40.90 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Invoked RoslynAnalysisRunner static constructor.
 RoslynAnalysisRunner will not be running.
 RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.637 seconds
+- Completed reload, in  1.685 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.002596 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.317 seconds
-Platform modules already initialized, skipping
-========================================================================
-Worker process is ready to serve import requests
-Launching external process: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Tools/UnityShaderCompiler
-Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
-Refreshing native plugins compatible for Editor in 0.56 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2047 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 160.5 MB.
-System memory in use after: 160.6 MB.
-
-Unloading 57 unused Assets to reduce memory usage. Loaded Objects now: 2453.
-Total: 4.261375 ms (FindLiveObjects: 0.183583 ms CreateObjectMapping: 0.042083 ms MarkObjects: 3.996625 ms  DeleteObjects: 0.037625 ms)
-
-========================================================================
-Received Import Request.
-  path: Assets/Creator Kit - RPG/violet-purple-tree-leaf-plant-qSa3HpKp_t.jpeg
-  artifactKey: Guid(b63191036c2714a15bcfe74be22dcf87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/violet-purple-tree-leaf-plant-qSa3HpKp_t.jpeg using Guid(b63191036c2714a15bcfe74be22dcf87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc5c48e3a67c6af24bffdb2007995515') in 0.569275 seconds
-  Import took 0.572713 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 168.037166 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree2_Sheet.png
-  artifactKey: Guid(4c4775fa3485eda4197558b5d1206d16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree2_Sheet.png using Guid(4c4775fa3485eda4197558b5d1206d16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a3518468e18615f5a73d279b446f363') in 0.469291 seconds
-  Import took 0.472678 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.003908 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree2_Sheet.png
-  artifactKey: Guid(4c4775fa3485eda4197558b5d1206d16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree2_Sheet.png using Guid(4c4775fa3485eda4197558b5d1206d16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a3518468e18615f5a73d279b446f363') in 0.033510 seconds
-  Import took 0.036473 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1587.841870 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd3402e859625d26969bd866278be17ec') in 0.013147 seconds
-  Import took 0.017854 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 94.728703 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aeb0c97f89c26e31e34dda48f01b5dfe') in 0.006974 seconds
-  Import took 0.010682 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 67.849348 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e3fc4cc855d096e479b5f6cd80e183f3') in 0.007869 seconds
-  Import took 0.011644 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 12.528075 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '00b89fffb81f6b121dc89394d317c35f') in 0.006992 seconds
-  Import took 0.010540 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 11.088339 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree3_Sheet.png
-  artifactKey: Guid(12d14b4f7de20ff4da9bc415c17c4162) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Animated_Tree3_Sheet.png using Guid(12d14b4f7de20ff4da9bc415c17c4162) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '432d043b860192559916e02101c948d9') in 0.035764 seconds
-  Import took 0.038815 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 14.271844 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e7d3269a6790469d7cbf455c3e73f899') in 0.007466 seconds
-  Import took 0.011179 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.249179 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials
-  artifactKey: Guid(fd42c4281a96eff4eaaf130dfb11f1da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials using Guid(fd42c4281a96eff4eaaf130dfb11f1da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85909e07c4ea8c498e294c3cba7fa66b') in 0.001065 seconds
-  Import took 0.004992 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 236.217395 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png
-  artifactKey: Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel Tree.png using Guid(595497d5b1b2e406c926475532c72062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f82ae6261dad2e07d69b5da24d86adc6') in 0.009300 seconds
-  Import took 0.012603 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 85.734989 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel_Tree.png
-  artifactKey: Guid(e9b90d2cd7ec142008b253e88d73d988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel_Tree.png using Guid(e9b90d2cd7ec142008b253e88d73d988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7cfe320594001641b644b03e06afea49') in 0.036636 seconds
-  Import took 0.039592 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.004157 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.67 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.323 seconds
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 171.2 MB.
-System memory in use after: 171.3 MB.
-
-Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2466.
-Total: 3.735792 ms (FindLiveObjects: 0.122459 ms CreateObjectMapping: 0.038958 ms MarkObjects: 3.549083 ms  DeleteObjects: 0.024542 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 164.738750 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel_Tree.png
-  artifactKey: Guid(e9b90d2cd7ec142008b253e88d73d988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Purpel_Tree.png using Guid(e9b90d2cd7ec142008b253e88d73d988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b2ffc3186cd6d73237af2183b0d1eeef') in 0.113352 seconds
-  Import took 0.116108 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 243.376132 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP.png
-  artifactKey: Guid(7a68ccc3f2e1f42b9871d7f1f6136f2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP.png using Guid(7a68ccc3f2e1f42b9871d7f1f6136f2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90b0198d402e40c050b0dfe90d623f3d') in 0.014498 seconds
-  Import took 0.017620 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002345 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.299 seconds
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.68 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 171.5 MB.
-System memory in use after: 171.6 MB.
-
-Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2472.
-Total: 4.294167 ms (FindLiveObjects: 0.152334 ms CreateObjectMapping: 0.041541 ms MarkObjects: 4.059958 ms  DeleteObjects: 0.038625 ms)
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.004126 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.67 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Invoked RoslynAnalysisRunner static constructor.
-RoslynAnalysisRunner will not be running.
-RoslynAnalysisRunner has terminated.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.239 seconds
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.47 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 171.7 MB.
-System memory in use after: 171.8 MB.
-
-Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2475.
-Total: 4.101250 ms (FindLiveObjects: 0.137584 ms CreateObjectMapping: 0.039875 ms MarkObjects: 3.899291 ms  DeleteObjects: 0.023833 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 948.412494 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/ezgif.com-gif-maker.gif
-  artifactKey: Guid(3416820e8f4ab4fc39844eac06fea234) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/ezgif.com-gif-maker.gif using Guid(3416820e8f4ab4fc39844eac06fea234) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bcecea6aa34c4dfbdbbe990162b8f617') in 0.524085 seconds
-  Import took 0.527359 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 233.945408 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP2.png
-  artifactKey: Guid(0598ffd4c9f994e65b5193ef51d6297b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP2.png using Guid(0598ffd4c9f994e65b5193ef51d6297b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3edc50811eb695f36ddf26009e406504') in 0.012777 seconds
-  Import took 0.015772 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000229 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP4.png
-  artifactKey: Guid(dad174480e2724a5cb19b9e2d2f541ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP4.png using Guid(dad174480e2724a5cb19b9e2d2f541ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '649b5344800a8102ce24a0cfc4317740') in 0.008336 seconds
-  Import took 0.010954 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000291 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP3.png
-  artifactKey: Guid(3a86eec16c27f4c9cb371032406ff875) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP3.png using Guid(3a86eec16c27f4c9cb371032406ff875) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2adb74625648f3d2cebbdb6a06bd90b9') in 0.008240 seconds
-  Import took 0.010551 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000263 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP2.png
-  artifactKey: Guid(0598ffd4c9f994e65b5193ef51d6297b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP2.png using Guid(0598ffd4c9f994e65b5193ef51d6297b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3edc50811eb695f36ddf26009e406504') in 0.007748 seconds
-  Import took 0.010105 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000250 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP5.png
-  artifactKey: Guid(6e50d1f2b3fe84c1f9e52b9d01baff13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP5.png using Guid(6e50d1f2b3fe84c1f9e52b9d01baff13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f3bbd3419b9d114867111d9b7013249') in 0.008575 seconds
-  Import took 0.011215 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000332 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP6.png
-  artifactKey: Guid(faa9cce9e69224bfca516ff0435fbae2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/TreeP6.png using Guid(faa9cce9e69224bfca516ff0435fbae2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e6ecfc4dfd13bb453d9b85169f4c2c8') in 0.008449 seconds
-  Import took 0.011007 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002385 seconds.
+Registered in 0.001630 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
@@ -325,37 +58,304 @@ Invoked RoslynAnalysisRunner static constructor.
 RoslynAnalysisRunner will not be running.
 RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.320 seconds
+- Completed reload, in  2.496 seconds
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+========================================================================
+Worker process is ready to serve import requests
+Launching external process: /Applications/Unity/Hub/Editor/2020.3.2f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 176.7 MB.
-System memory in use after: 176.8 MB.
+Unloading 2047 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 160.5 MB.
+System memory in use after: 160.6 MB.
 
-Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2479.
-Total: 4.024500 ms (FindLiveObjects: 0.168292 ms CreateObjectMapping: 0.041291 ms MarkObjects: 3.780375 ms  DeleteObjects: 0.033542 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 2824.413268 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials/TreeP.mat
-  artifactKey: Guid(e59890115a01c4e6da2deda52f5c6137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Animated Environment/Materials/TreeP.mat using Guid(e59890115a01c4e6da2deda52f5c6137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48b3f162b0669f739745c4fa1a5cfdfc') in 0.727251 seconds
-  Import took 0.730822 seconds .
+Unloading 57 unused Assets to reduce memory usage. Loaded Objects now: 2453.
+Total: 3.967542 ms (FindLiveObjects: 0.191584 ms CreateObjectMapping: 0.043334 ms MarkObjects: 3.694125 ms  DeleteObjects: 0.037333 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1166.314759 seconds.
-  path: Assets/Creator Kit - RPG/Art/Sprites/Characters/rope.png
-  artifactKey: Guid(e4b03efa568b64fe8a2d3b5032df4b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Creator Kit - RPG/Art/Sprites/Characters/rope.png using Guid(e4b03efa568b64fe8a2d3b5032df4b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd8070c2c2b5c82a57b83ab81b0be8cb') in 0.063313 seconds
-  Import took 0.066616 seconds .
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8f3421d9a178db72025d8f0ae6864fc') in 0.019806 seconds
+  Import took 0.022731 seconds .
 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.003214 seconds.
+Registered in 0.001689 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.69 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.378 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 159.2 MB.
+System memory in use after: 159.3 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2456.
+Total: 3.767292 ms (FindLiveObjects: 0.163917 ms CreateObjectMapping: 0.039375 ms MarkObjects: 3.536458 ms  DeleteObjects: 0.026791 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 201.136072 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3bdec8982d25dd327e3384f7854616bf') in 0.018730 seconds
+  Import took 0.022451 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 226.453626 seconds.
+  path: Packages/com.unity.ext.nunit
+  artifactKey: Guid(25a477c2f24db8778a4179421a32cc21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit using Guid(25a477c2f24db8778a4179421a32cc21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e5dc5b53de0d7c631f6568cf7be60d1') in 0.001460 seconds
+  Import took 0.007569 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.060871 seconds.
+  path: Packages/com.unity.ext.nunit/package.json
+  artifactKey: Guid(8143d3a8390f2c64685e3bc272bd9e90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/package.json using Guid(8143d3a8390f2c64685e3bc272bd9e90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '71793cb7da908e00f7194a3f4c615da3') in 0.865588 seconds
+  Import took 0.868550 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.955615 seconds.
+  path: Packages/com.unity.ext.nunit/README.md
+  artifactKey: Guid(5da62a0c1c5218c4aa16b74546a7822d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/README.md using Guid(5da62a0c1c5218c4aa16b74546a7822d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ccaf5dde5264abcacaf1ce841f75b94') in 0.820405 seconds
+  Import took 0.823917 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.752685 seconds.
+  path: Packages/com.unity.ext.nunit/net35
+  artifactKey: Guid(a36d8b72880a8004f96ac54ce4598ff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/net35 using Guid(a36d8b72880a8004f96ac54ce4598ff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b017c1d66d4c2905da9884135ca10c0a') in 0.000757 seconds
+  Import took 0.003496 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000595 seconds.
+  path: Packages/com.unity.ext.nunit/net35
+  artifactKey: Guid(a36d8b72880a8004f96ac54ce4598ff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/net35 using Guid(a36d8b72880a8004f96ac54ce4598ff9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b017c1d66d4c2905da9884135ca10c0a') in 0.000665 seconds
+  Import took 0.003254 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.929026 seconds.
+  path: Packages/com.unity.ext.nunit/LICENSE.md
+  artifactKey: Guid(f91a00d2dca52b843b2d50ccf750737d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/LICENSE.md using Guid(f91a00d2dca52b843b2d50ccf750737d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '202bef59b71a6b0f59d7882ff35de0d0') in 0.003489 seconds
+  Import took 0.007961 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.328928 seconds.
+  path: Packages/com.unity.ext.nunit/CHANGELOG.md
+  artifactKey: Guid(f49bbe06ffa5ae24abe32abdab430c24) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.ext.nunit/CHANGELOG.md using Guid(f49bbe06ffa5ae24abe32abdab430c24) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '63da43ccf6331c6aec99fbbefd574b51') in 0.003305 seconds
+  Import took 0.007567 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.003029 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.73 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.366 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 168.0 MB.
+System memory in use after: 168.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2459.
+Total: 4.044458 ms (FindLiveObjects: 0.321416 ms CreateObjectMapping: 0.040042 ms MarkObjects: 3.657000 ms  DeleteObjects: 0.024875 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002261 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.68 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.304 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.54 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 168.3 MB.
+System memory in use after: 168.4 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2462.
+Total: 4.316375 ms (FindLiveObjects: 0.241209 ms CreateObjectMapping: 0.042250 ms MarkObjects: 4.003500 ms  DeleteObjects: 0.028333 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 915.997781 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Hexe(new).anim
+  artifactKey: Guid(720dae0b89432436c88dcdef22488bb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Hexe(new).anim using Guid(720dae0b89432436c88dcdef22488bb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82829c76419287529832a88f748623c0') in 0.570509 seconds
+  Import took 0.573420 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 24.203255 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3c399c36f90d52d7f1bec2f6435b7d7c') in 0.001781 seconds
+  Import took 0.004722 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 35.372069 seconds.
+  path: Assets/Creator Kit - RPG/Art/Animators/Villager02.controller
+  artifactKey: Guid(e4b7a04346260b24b987e197856cb49d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/Animators/Villager02.controller using Guid(e4b7a04346260b24b987e197856cb49d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bacfdcfd35cc98fe385a82da41c033c') in 0.159053 seconds
+  Import took 0.162081 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 165.517994 seconds.
+  path: Assets/pig.anim
+  artifactKey: Guid(d706af75230934997a13ee05e720598a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/pig.anim using Guid(d706af75230934997a13ee05e720598a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95f3b0521d63ba2f49f08b4e8483b22d') in 0.005518 seconds
+  Import took 0.010990 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.304791 seconds.
+  path: Assets/Tilemaps.controller
+  artifactKey: Guid(5238ddc61031a46a3aad1e65b49e447b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilemaps.controller using Guid(5238ddc61031a46a3aad1e65b49e447b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4229fa1e48d4b4c5c4ce6628046810f') in 0.004136 seconds
+  Import took 0.008297 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000335 seconds.
+  path: Assets/Tilemaps.controller
+  artifactKey: Guid(5238ddc61031a46a3aad1e65b49e447b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilemaps.controller using Guid(5238ddc61031a46a3aad1e65b49e447b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4229fa1e48d4b4c5c4ce6628046810f') in 0.003003 seconds
+  Import took 0.006561 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 166.980312 seconds.
+  path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+  artifactKey: Guid(f952c082cb03451daed3ee968ac6c63e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset using Guid(f952c082cb03451daed3ee968ac6c63e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f66d3ba1d2b812a2e1b1d0dfd031c593') in 0.099128 seconds
+  Import took 0.103454 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000361 seconds.
+  path: Assets/TutorialInfo/Icons/Help_Icon.png
+  artifactKey: Guid(a186f8a87ca4f4d3aa864638ad5dfb65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TutorialInfo/Icons/Help_Icon.png using Guid(a186f8a87ca4f4d3aa864638ad5dfb65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'add08f6c7010850f3c4b51c1960775ac') in 0.489962 seconds
+  Import took 0.492426 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 170.131764 seconds.
+  path: Assets/hexe1.png
+  artifactKey: Guid(ed707fb10038a47c6a839315fd47418e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe1.png using Guid(ed707fb10038a47c6a839315fd47418e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b99557f9ee66dca2015e3558f2d4f7e0') in 0.095340 seconds
+  Import took 0.098452 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000222 seconds.
+  path: Assets/hexe4.png
+  artifactKey: Guid(d87e413565a8844cebd18729528b3fc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe4.png using Guid(d87e413565a8844cebd18729528b3fc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a4bc85c57a9a9e2f9714fcf8f99018e') in 0.010872 seconds
+  Import took 0.013529 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000207 seconds.
+  path: Assets/hexe1.png
+  artifactKey: Guid(ed707fb10038a47c6a839315fd47418e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe1.png using Guid(ed707fb10038a47c6a839315fd47418e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b99557f9ee66dca2015e3558f2d4f7e0') in 0.007839 seconds
+  Import took 0.010364 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000250 seconds.
+  path: Assets/hexe2.png
+  artifactKey: Guid(2e2455914ec304290a2a56909707846d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe2.png using Guid(2e2455914ec304290a2a56909707846d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7245526937c7eeb0667764cb3f681a23') in 0.007134 seconds
+  Import took 0.009579 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000183 seconds.
+  path: Assets/hexe3.png
+  artifactKey: Guid(5ec4f46e0cd584a009351624c74567ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe3.png using Guid(5ec4f46e0cd584a009351624c74567ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4f5625d1bcf41157b4a2dbbee6e87ae1') in 0.008224 seconds
+  Import took 0.010689 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.018481 seconds.
+  path: Assets/hexe3.png
+  artifactKey: Guid(5ec4f46e0cd584a009351624c74567ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hexe3.png using Guid(5ec4f46e0cd584a009351624c74567ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4f5625d1bcf41157b4a2dbbee6e87ae1') in 0.009772 seconds
+  Import took 0.012780 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002240 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.398 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.69 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 189.2 MB.
+System memory in use after: 189.3 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2472.
+Total: 4.432041 ms (FindLiveObjects: 0.183459 ms CreateObjectMapping: 0.041833 ms MarkObjects: 4.164750 ms  DeleteObjects: 0.040166 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.004245 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
@@ -365,14 +365,1349 @@ Invoked RoslynAnalysisRunner static constructor.
 RoslynAnalysisRunner will not be running.
 RoslynAnalysisRunner has terminated.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.244 seconds
+- Completed reload, in  2.403 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.72 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 189.4 MB.
+System memory in use after: 189.5 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2475.
+Total: 4.498708 ms (FindLiveObjects: 0.239791 ms CreateObjectMapping: 0.042917 ms MarkObjects: 4.178667 ms  DeleteObjects: 0.036083 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.005016 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.78 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.581 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.71 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 189.6 MB.
+System memory in use after: 189.7 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2478.
+Total: 4.417542 ms (FindLiveObjects: 0.248209 ms CreateObjectMapping: 0.043417 ms MarkObjects: 4.089958 ms  DeleteObjects: 0.033833 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 865.882879 seconds.
+  path: Assets/Pig1.png
+  artifactKey: Guid(3b5b3eaaa07814ea38d46afba395bf24) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pig1.png using Guid(3b5b3eaaa07814ea38d46afba395bf24) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd6a844c419bd69beddc1adfd332cc52') in 0.126116 seconds
+  Import took 0.128963 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000208 seconds.
+  path: Assets/Pig4.png
+  artifactKey: Guid(ca1a9b804be7448e8b6093e4fb71c18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pig4.png using Guid(ca1a9b804be7448e8b6093e4fb71c18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ffad870cb5979c635559cfee10ec475') in 0.015597 seconds
+  Import took 0.018252 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000208 seconds.
+  path: Assets/Pig2.png
+  artifactKey: Guid(c791ee6d5979a46d6a2cdc0093645e87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pig2.png using Guid(c791ee6d5979a46d6a2cdc0093645e87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b35a2e8d84fefe847b0fcebe7d66d52b') in 0.009594 seconds
+  Import took 0.012586 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000201 seconds.
+  path: Assets/Pig3.png
+  artifactKey: Guid(e2dd205b91ae34f8cb8073c5103ac1fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pig3.png using Guid(e2dd205b91ae34f8cb8073c5103ac1fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'db54463a80f98e528f51cc6033ae728b') in 0.012985 seconds
+  Import took 0.015804 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.682933 seconds.
+  path: Assets/Pig1.controller
+  artifactKey: Guid(d8b030c5c38f847aa9a87c3e5bfede2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pig1.controller using Guid(d8b030c5c38f847aa9a87c3e5bfede2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '54fe432d415e4657da706358167e679f') in 0.005699 seconds
+  Import took 0.009247 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.003446 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.378 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.70 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 190.0 MB.
+System memory in use after: 190.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2484.
+Total: 4.364292 ms (FindLiveObjects: 0.194916 ms CreateObjectMapping: 0.041292 ms MarkObjects: 4.092542 ms  DeleteObjects: 0.033792 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002204 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.67 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.366 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.67 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 190.2 MB.
+System memory in use after: 190.3 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2487.
+Total: 4.013334 ms (FindLiveObjects: 0.158041 ms CreateObjectMapping: 0.041584 ms MarkObjects: 3.782541 ms  DeleteObjects: 0.030333 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002687 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.313 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.74 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 190.5 MB.
+System memory in use after: 190.6 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2490.
+Total: 3.958750 ms (FindLiveObjects: 0.188875 ms CreateObjectMapping: 0.040292 ms MarkObjects: 3.702916 ms  DeleteObjects: 0.025333 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 2523.852905 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 0.prefab
+  artifactKey: Guid(13dcf6dcf8e0f442e95d8714dcc4ba15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 0.prefab using Guid(13dcf6dcf8e0f442e95d8714dcc4ba15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f340f07e986e0e37c4a2c9e3f680a8b') in 0.224906 seconds
+  Import took 0.228033 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000188 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 2.prefab
+  artifactKey: Guid(ba139b8176ffc426bb00fbe377dd704a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 2.prefab using Guid(ba139b8176ffc426bb00fbe377dd704a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '34725190f27d99db062a8870c8d035f5') in 0.013425 seconds
+  Import took 0.016010 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000255 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 4.prefab
+  artifactKey: Guid(0b28bc885bfce48d6bff8900da845cb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 4.prefab using Guid(0b28bc885bfce48d6bff8900da845cb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b265d36a7ea20e49c4ea1c36a16d397d') in 0.006713 seconds
+  Import took 0.009406 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000185 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 3.prefab
+  artifactKey: Guid(8ad5c786eb7b149c09ecc04090b5087d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 3.prefab using Guid(8ad5c786eb7b149c09ecc04090b5087d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a84aab2e455557ede9bffc1f06f1943c') in 0.006526 seconds
+  Import took 0.008995 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000215 seconds.
+  path: Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 1.prefab
+  artifactKey: Guid(71ba34d6d86b0486daec9d252186e8f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Gameplay Prefabs/Decorations/Bush 1.prefab using Guid(71ba34d6d86b0486daec9d252186e8f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd17157bea63a9d3f6d4cca9c9341f318') in 0.006266 seconds
+  Import took 0.008923 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.004585 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.77 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.433 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 195.0 MB.
+System memory in use after: 195.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2497.
+Total: 4.136792 ms (FindLiveObjects: 0.176250 ms CreateObjectMapping: 0.040666 ms MarkObjects: 3.889709 ms  DeleteObjects: 0.028750 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002615 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.65 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.346 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 195.3 MB.
+System memory in use after: 195.4 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2500.
+Total: 4.012125 ms (FindLiveObjects: 0.172083 ms CreateObjectMapping: 0.040959 ms MarkObjects: 3.771291 ms  DeleteObjects: 0.026791 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 9.87 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 156.7 MB.
+System memory in use after: 156.8 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2500.
+Total: 4.218542 ms (FindLiveObjects: 0.166458 ms CreateObjectMapping: 0.040666 ms MarkObjects: 3.974709 ms  DeleteObjects: 0.035208 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002007 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.377 seconds
 Platform modules already initialized, skipping
 Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 181.6 MB.
-System memory in use after: 181.6 MB.
+System memory in use before: 196.0 MB.
+System memory in use after: 196.2 MB.
 
-Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2519.
-Total: 4.092708 ms (FindLiveObjects: 0.157042 ms CreateObjectMapping: 0.040916 ms MarkObjects: 3.867250 ms  DeleteObjects: 0.026291 ms)
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2503.
+Total: 3.770375 ms (FindLiveObjects: 0.149459 ms CreateObjectMapping: 0.041375 ms MarkObjects: 3.553875 ms  DeleteObjects: 0.024833 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001836 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.64 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.426 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.72 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 196.3 MB.
+System memory in use after: 196.4 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2506.
+Total: 4.068875 ms (FindLiveObjects: 0.209667 ms CreateObjectMapping: 0.040542 ms MarkObjects: 3.789208 ms  DeleteObjects: 0.028250 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 2505.662516 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '413b1bc6161e349d6727ac0ccddbfa23') in 0.016650 seconds
+  Import took 0.019807 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001534 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.365 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 196.5 MB.
+System memory in use after: 196.6 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2509.
+Total: 3.965959 ms (FindLiveObjects: 0.154250 ms CreateObjectMapping: 0.041292 ms MarkObjects: 3.742458 ms  DeleteObjects: 0.026708 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.70 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 157.6 MB.
+System memory in use after: 157.7 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2509.
+Total: 4.556750 ms (FindLiveObjects: 0.243375 ms CreateObjectMapping: 0.044583 ms MarkObjects: 4.232584 ms  DeleteObjects: 0.033042 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 584.712286 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c95526795fb40b3fb8cd9e0ae772c64') in 0.021117 seconds
+  Import took 0.025330 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001979 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.354 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 196.9 MB.
+System memory in use after: 197.0 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2512.
+Total: 3.809125 ms (FindLiveObjects: 0.112458 ms CreateObjectMapping: 0.039042 ms MarkObjects: 3.635041 ms  DeleteObjects: 0.021875 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 118.176593 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9890157c9e9a5a24f4132c90bc4418ff') in 0.016412 seconds
+  Import took 0.019467 seconds .
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.08 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.0 MB.
+System memory in use after: 158.1 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2512.
+Total: 4.930250 ms (FindLiveObjects: 0.269666 ms CreateObjectMapping: 0.042167 ms MarkObjects: 4.586833 ms  DeleteObjects: 0.030166 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 180.626157 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cb8eab85715b8cd25607efd43b039fce') in 0.002284 seconds
+  Import took 0.007664 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.147896 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9b83f685cbff7a5326074e897340d477') in 0.008232 seconds
+  Import took 0.013139 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.438767 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '863757f811eb8d4cad526beaf30e8aab') in 0.001018 seconds
+  Import took 0.004175 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 49.554856 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '844dd1017808e2fbe09922f5da51ec3d') in 0.001453 seconds
+  Import took 0.004515 seconds .
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.48 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.1 MB.
+System memory in use after: 158.2 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2512.
+Total: 7.027959 ms (FindLiveObjects: 0.232334 ms CreateObjectMapping: 0.044875 ms MarkObjects: 6.724292 ms  DeleteObjects: 0.025125 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.004169 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.642 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 197.3 MB.
+System memory in use after: 197.3 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2515.
+Total: 3.829417 ms (FindLiveObjects: 0.133917 ms CreateObjectMapping: 0.041166 ms MarkObjects: 3.619125 ms  DeleteObjects: 0.034208 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.33 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.3 MB.
+System memory in use after: 158.4 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2515.
+Total: 4.069542 ms (FindLiveObjects: 0.171708 ms CreateObjectMapping: 0.039292 ms MarkObjects: 3.832375 ms  DeleteObjects: 0.024875 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 9.80 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.3 MB.
+System memory in use after: 158.4 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2515.
+Total: 5.005417 ms (FindLiveObjects: 0.256417 ms CreateObjectMapping: 0.044459 ms MarkObjects: 4.670500 ms  DeleteObjects: 0.032500 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.94 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.5 MB.
+System memory in use after: 158.6 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2515.
+Total: 10.690333 ms (FindLiveObjects: 0.339709 ms CreateObjectMapping: 0.041166 ms MarkObjects: 10.260334 ms  DeleteObjects: 0.047708 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.24 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.6 MB.
+System memory in use after: 158.7 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2515.
+Total: 4.233875 ms (FindLiveObjects: 0.160250 ms CreateObjectMapping: 0.043375 ms MarkObjects: 3.999459 ms  DeleteObjects: 0.029625 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 1868.023982 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f8fe3aaf91f5d57a89fd404d58a148c') in 0.033948 seconds
+  Import took 0.037170 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.789187 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53991a8a6c1bd05eaee2b2e076efbd89') in 0.001233 seconds
+  Import took 0.004493 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001611 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.452 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 198.0 MB.
+System memory in use after: 198.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2518.
+Total: 4.360541 ms (FindLiveObjects: 0.225375 ms CreateObjectMapping: 0.043625 ms MarkObjects: 4.064958 ms  DeleteObjects: 0.025500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 358.245965 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd8a92c8583f25de7acacab66aa215501') in 0.029149 seconds
+  Import took 0.033340 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 172.403883 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '291c4e49e57d2073d18dcb9a3d7e25bd') in 0.006750 seconds
+  Import took 0.011137 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.337281 seconds.
+  path: Assets/Creator Kit - RPG/Music/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan.mp3
+  artifactKey: Guid(975096a429eff4cb7b88559dcf1fae57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Music/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan.mp3 using Guid(975096a429eff4cb7b88559dcf1fae57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36a289dd2c8e9ca5e620b97022af2171') in 0.646313 seconds
+  Import took 0.649964 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000201 seconds.
+  path: Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3
+  artifactKey: Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3 using Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '56c6dca612ff9c2da5c60cfc1c2f8534') in 0.011700 seconds
+  Import took 0.014501 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000195 seconds.
+  path: Assets/Creator Kit - RPG/Music/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan.mp3
+  artifactKey: Guid(975096a429eff4cb7b88559dcf1fae57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Music/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan.mp3 using Guid(975096a429eff4cb7b88559dcf1fae57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36a289dd2c8e9ca5e620b97022af2171') in 0.007327 seconds
+  Import took 0.010269 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002521 seconds.
+  path: Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3
+  artifactKey: Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Music/Menu Background-Music.mp3 using Guid(489686ffc9b65438f837fb4d723b6d5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '56c6dca612ff9c2da5c60cfc1c2f8534') in 0.007120 seconds
+  Import took 0.010008 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001752 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.64 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.429 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 202.6 MB.
+System memory in use after: 202.7 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2524.
+Total: 4.164167 ms (FindLiveObjects: 0.225333 ms CreateObjectMapping: 0.044167 ms MarkObjects: 3.862292 ms  DeleteObjects: 0.031167 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001567 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.350 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 202.8 MB.
+System memory in use after: 202.9 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2527.
+Total: 4.215083 ms (FindLiveObjects: 0.209042 ms CreateObjectMapping: 0.039458 ms MarkObjects: 3.940042 ms  DeleteObjects: 0.024666 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001544 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.70 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.434 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.68 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 203.0 MB.
+System memory in use after: 203.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2530.
+Total: 3.863584 ms (FindLiveObjects: 0.157875 ms CreateObjectMapping: 0.041125 ms MarkObjects: 3.637167 ms  DeleteObjects: 0.026500 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.51 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 164.1 MB.
+System memory in use after: 164.2 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2530.
+Total: 4.463875 ms (FindLiveObjects: 0.247875 ms CreateObjectMapping: 0.042333 ms MarkObjects: 4.142500 ms  DeleteObjects: 0.028917 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.97 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 164.1 MB.
+System memory in use after: 164.2 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2530.
+Total: 3.912833 ms (FindLiveObjects: 0.172000 ms CreateObjectMapping: 0.041209 ms MarkObjects: 3.675250 ms  DeleteObjects: 0.023417 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 439.145033 seconds.
+  path: Assets/Creator Kit - RPG/Cutscene/Prefabs/Cutscene.prefab
+  artifactKey: Guid(59277b2399f6844aa988bef6a308e319) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Cutscene/Prefabs/Cutscene.prefab using Guid(59277b2399f6844aa988bef6a308e319) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08ab7598071b7df961daa65e207a1e3b') in 0.221911 seconds
+  Import took 0.225758 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 198.243889 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a692dca928f54e6b90e232653eef5e88') in 0.001658 seconds
+  Import took 0.004745 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1079.909478 seconds.
+  path: Assets/Creator Kit - RPG/Audio/BGM_QuestComplete.ogg
+  artifactKey: Guid(93850243ac83fbf4597b770e9f05bb99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/BGM_QuestComplete.ogg using Guid(93850243ac83fbf4597b770e9f05bb99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4eeeb430b1e38ab54bf85b93b495fca7') in 0.384136 seconds
+  Import took 0.387052 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 125.552944 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Low.asset
+  artifactKey: Guid(4cbdc7d6ba097b44581508371de29a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Low.asset using Guid(4cbdc7d6ba097b44581508371de29a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70b58e46f38a760e4194c4a73c0d01f0') in 0.009172 seconds
+  Import took 0.013385 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000332 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_LowLeft.asset
+  artifactKey: Guid(83932b919b40628459b112fb8ed03a50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_LowLeft.asset using Guid(83932b919b40628459b112fb8ed03a50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '224b0156568fd79fb449c9cfcd16e47c') in 0.003226 seconds
+  Import took 0.007775 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000233 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Low.asset
+  artifactKey: Guid(4cbdc7d6ba097b44581508371de29a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Low.asset using Guid(4cbdc7d6ba097b44581508371de29a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70b58e46f38a760e4194c4a73c0d01f0') in 0.002463 seconds
+  Import took 0.007112 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000386 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep01.ogg
+  artifactKey: Guid(b9f95e88528322d45ab468493fda9ea6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep01.ogg using Guid(b9f95e88528322d45ab468493fda9ea6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f12740d4072993cc287588a4c04b096a') in 0.009751 seconds
+  Import took 0.013526 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000238 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Mid.asset
+  artifactKey: Guid(ca8020a2c5611a74dbb23618205c716d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Mid.asset using Guid(ca8020a2c5611a74dbb23618205c716d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7281045c690a03f6e9d5e05c0f6f402a') in 0.002238 seconds
+  Import took 0.005577 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000209 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_LowRight.asset
+  artifactKey: Guid(93751ebe5ddd18d4d900477e628ad3d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_LowRight.asset using Guid(93751ebe5ddd18d4d900477e628ad3d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26c9a1b39ef8e0e58fcfa11a230f6572') in 0.002111 seconds
+  Import took 0.005186 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000205 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Top.asset
+  artifactKey: Guid(e016b131819e0a5489be6708501eece6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_Top.asset using Guid(e016b131819e0a5489be6708501eece6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bd2298fbcc2cda7bddc218ad6ef33736') in 0.002311 seconds
+  Import took 0.005394 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000166 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_MidLeft.asset
+  artifactKey: Guid(a3309fed9bdb27046b0c97fb03afa313) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_MidLeft.asset using Guid(a3309fed9bdb27046b0c97fb03afa313) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4e2dd0b3ea465060d9ffa55311aaabb0') in 0.001983 seconds
+  Import took 0.004927 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000191 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_TopLeft.asset
+  artifactKey: Guid(f3c6c8b331a9fe841bd017599e8ed660) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_TopLeft.asset using Guid(f3c6c8b331a9fe841bd017599e8ed660) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc2e69df7faba6c08335459d43c7ff42') in 0.001824 seconds
+  Import took 0.004740 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000189 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_TopRight.asset
+  artifactKey: Guid(c7d496a947528e541a753ab03052c062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_TopRight.asset using Guid(c7d496a947528e541a753ab03052c062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ceb5bf5c67db7a0d46ad25961bb96da') in 0.001728 seconds
+  Import took 0.004325 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000206 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep02.ogg
+  artifactKey: Guid(354e3255e5315484d92e71b81aea53e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep02.ogg using Guid(354e3255e5315484d92e71b81aea53e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'acabcb2dcebfb3cf4860236766ce00e4') in 0.005949 seconds
+  Import took 0.008332 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000154 seconds.
+  path: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_MidRight.asset
+  artifactKey: Guid(e400a0b2660d36744af875a6ef93432a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/HighGrassAnimated/HighGrass_MidRight.asset using Guid(e400a0b2660d36744af875a6ef93432a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6514a28e42b77cf5aee3dde309a41d1a') in 0.001568 seconds
+  Import took 0.003858 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 214.727535 seconds.
+  path: Assets/cow side.png
+  artifactKey: Guid(e1a97ebe261524777897654178e9726c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/cow side.png using Guid(e1a97ebe261524777897654178e9726c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc879a1c2d705fe39517ec6e1b636c6a') in 0.067317 seconds
+  Import took 0.070215 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002203 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.69 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.358 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 207.8 MB.
+System memory in use after: 207.9 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2537.
+Total: 4.039792 ms (FindLiveObjects: 0.132667 ms CreateObjectMapping: 0.042792 ms MarkObjects: 3.835458 ms  DeleteObjects: 0.027750 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001602 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.68 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.417 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 208.0 MB.
+System memory in use after: 208.1 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2540.
+Total: 4.265458 ms (FindLiveObjects: 0.184666 ms CreateObjectMapping: 0.043209 ms MarkObjects: 4.000875 ms  DeleteObjects: 0.035375 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001541 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.387 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 208.3 MB.
+System memory in use after: 208.4 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2543.
+Total: 3.699625 ms (FindLiveObjects: 0.131000 ms CreateObjectMapping: 0.039042 ms MarkObjects: 3.502500 ms  DeleteObjects: 0.025542 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.72 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 169.3 MB.
+System memory in use after: 169.4 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2543.
+Total: 4.577666 ms (FindLiveObjects: 0.210542 ms CreateObjectMapping: 0.044291 ms MarkObjects: 4.291875 ms  DeleteObjects: 0.029125 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 421.979662 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '51fe8815f0fe9a800eddb0ce97252c05') in 0.015042 seconds
+  Import took 0.017992 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2825.468894 seconds.
+  path: Assets/Creator Kit - RPG/Audio
+  artifactKey: Guid(9517eb89f981b4b84b09b71074ad9b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio using Guid(9517eb89f981b4b84b09b71074ad9b75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cdd287e476592cd4782c63d587169665') in 0.001841 seconds
+  Import took 0.006527 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.080598 seconds.
+  path: Assets/Creator Kit - RPG/Audio/AudioMixer.mixer
+  artifactKey: Guid(757bde2b477994d60bfff9141343ce02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/AudioMixer.mixer using Guid(757bde2b477994d60bfff9141343ce02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92ae3d2508a35b1432803816e446a953') in 0.121802 seconds
+  Import took 0.125019 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000239 seconds.
+  path: Assets/Creator Kit - RPG/Audio/BGM_Item.ogg
+  artifactKey: Guid(d617102f0067466459a5a73c418501e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/BGM_Item.ogg using Guid(d617102f0067466459a5a73c418501e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d50dd3ab7f31612ea8f4315a2539281') in 0.086076 seconds
+  Import took 0.088494 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000243 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep01.ogg
+  artifactKey: Guid(d43c5e96d9cfe9b478c8fef306d1c418) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep01.ogg using Guid(d43c5e96d9cfe9b478c8fef306d1c418) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e027abe097dce22d177baeabedf602b1') in 0.011097 seconds
+  Import took 0.013883 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000217 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep02.ogg
+  artifactKey: Guid(bca5cb7c53133a04b863789ab7145691) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep02.ogg using Guid(bca5cb7c53133a04b863789ab7145691) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7b61e971b116798119192c0659a8e832') in 0.007823 seconds
+  Import took 0.010827 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000260 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_SandFootstep03.ogg
+  artifactKey: Guid(09d8499c275f57b4f92d20f3dd046823) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_SandFootstep03.ogg using Guid(09d8499c275f57b4f92d20f3dd046823) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7b41664e9ce33ec0e7ee369e5debe1a0') in 0.007933 seconds
+  Import took 0.010738 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000219 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_UIConfirm.ogg
+  artifactKey: Guid(4352d1e8bbb9cb442bb61f248d9f4cf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_UIConfirm.ogg using Guid(4352d1e8bbb9cb442bb61f248d9f4cf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '75eb9db05fcf174d7453a75dbc730b05') in 0.007200 seconds
+  Import took 0.009493 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000176 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_UINegative.ogg
+  artifactKey: Guid(33479c043d2e80542bcff1bba0d7aa86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_UINegative.ogg using Guid(33479c043d2e80542bcff1bba0d7aa86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '945bf4369fa682a4d59b9ee65cdf4156') in 0.007243 seconds
+  Import took 0.009657 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000212 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_07.ogg
+  artifactKey: Guid(5dc6e903aa825574bb02ea7d176e23ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_07.ogg using Guid(5dc6e903aa825574bb02ea7d176e23ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aa7e33588956cc4ad8a718bedee94a8a') in 0.006536 seconds
+  Import took 0.008757 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000177 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_08.ogg
+  artifactKey: Guid(ce8cc5626c5d7274aa7d1f7c03746429) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_08.ogg using Guid(ce8cc5626c5d7274aa7d1f7c03746429) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c3c29272ba17ad638731309abbe77ea') in 0.006651 seconds
+  Import took 0.008891 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000222 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_SandFootstep01.ogg
+  artifactKey: Guid(2e131117516c68c42a9eec1e25253e2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_SandFootstep01.ogg using Guid(2e131117516c68c42a9eec1e25253e2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f1684d1251bbbc0ef49adbabef1a7db9') in 0.006599 seconds
+  Import took 0.009371 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000305 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_UINavigate.ogg
+  artifactKey: Guid(b9464d87cce98664b9bc8ebd54f6a769) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_UINavigate.ogg using Guid(b9464d87cce98664b9bc8ebd54f6a769) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0bf0ec1986a7a672d557135878bc3ce0') in 0.007243 seconds
+  Import took 0.009806 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000285 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_SandFootstep02.ogg
+  artifactKey: Guid(f662c7666af885b429024de463095609) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_SandFootstep02.ogg using Guid(f662c7666af885b429024de463095609) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6822b72dbe4a0183a9faeef4284ea610') in 0.007087 seconds
+  Import took 0.009638 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000199 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_02.ogg
+  artifactKey: Guid(8f654c94c7f51274bbd91f149809a23a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_02.ogg using Guid(8f654c94c7f51274bbd91f149809a23a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '16218c77cf51e044f1d8cc1e0965ea4c') in 0.006713 seconds
+  Import took 0.009104 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000226 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep03.ogg
+  artifactKey: Guid(8c2653fdb3b7ed14b81e093ec9edf966) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_GrassFootstep03.ogg using Guid(8c2653fdb3b7ed14b81e093ec9edf966) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '62d93605ec5ec830447338716447d2cf') in 0.006708 seconds
+  Import took 0.008958 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000195 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_06.ogg
+  artifactKey: Guid(9db5b541c35f0ff41bac242c05a5d9dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_06.ogg using Guid(9db5b541c35f0ff41bac242c05a5d9dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f5603dcf611effc05869c436352d069') in 0.006448 seconds
+  Import took 0.008789 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000199 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_05.ogg
+  artifactKey: Guid(87596260a905cb54f8a948b92464555c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_05.ogg using Guid(87596260a905cb54f8a948b92464555c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02bbfbbf82a1b1cd4bf50eb9d292b7b9') in 0.007279 seconds
+  Import took 0.009874 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000157 seconds.
+  path: Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg
+  artifactKey: Guid(c6b1e4491dcc9de4dad8102c76c2b05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg using Guid(c6b1e4491dcc9de4dad8102c76c2b05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e6242463a3ab0448f772c07405d6d23a') in 0.006932 seconds
+  Import took 0.009307 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000180 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_01.ogg
+  artifactKey: Guid(c12c9679a9c033a49bc4d8dc1d66eafb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_01.ogg using Guid(c12c9679a9c033a49bc4d8dc1d66eafb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a9fc293fd3ddce1f70ee1b381dd04770') in 0.006884 seconds
+  Import took 0.009399 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_03.ogg
+  artifactKey: Guid(21554fbce2c5f704fa8305bf041c3082) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_03.ogg using Guid(21554fbce2c5f704fa8305bf041c3082) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '157f761e83d3eb617e10a9a42a819679') in 0.007165 seconds
+  Import took 0.009434 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000169 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_Voice01_04.ogg
+  artifactKey: Guid(afc52bfa55fd3234fb1fc60b7d5f549a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_Voice01_04.ogg using Guid(afc52bfa55fd3234fb1fc60b7d5f549a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '228bb29eb3cc3253ea380ea1575f27ed') in 0.007433 seconds
+  Import took 0.009973 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000202 seconds.
+  path: Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep03.ogg
+  artifactKey: Guid(f87e8c2655f10d6438d911159343332c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/SFX_InsideFootstep03.ogg using Guid(f87e8c2655f10d6438d911159343332c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c7244453c53bf13f4c53d03da112d2e6') in 0.007366 seconds
+  Import took 0.010231 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000166 seconds.
+  path: Assets/Creator Kit - RPG/Audio/show-1.ogg
+  artifactKey: Guid(46e6c79da3ec0f14f95bb09260978820) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/show-1.ogg using Guid(46e6c79da3ec0f14f95bb09260978820) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4135d25f87a3b682238c182819b023cd') in 0.006672 seconds
+  Import took 0.009405 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 250.046219 seconds.
+  path: Assets/Creator Kit - RPG/Audio/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan copy.ogg
+  artifactKey: Guid(8bd47da460b714b469880cb01001a18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/2021-02-23_-_Fantasy_Ambience_-_David_Fesliyan copy.ogg using Guid(8bd47da460b714b469880cb01001a18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '27e4944d5d7aad574117705dc75baa75') in 0.008012 seconds
+  Import took 0.011024 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002621 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.72 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.389 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 213.2 MB.
+System memory in use after: 213.3 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2547.
+Total: 3.831500 ms (FindLiveObjects: 0.113500 ms CreateObjectMapping: 0.039917 ms MarkObjects: 3.654875 ms  DeleteObjects: 0.022458 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.003996 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.345 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 213.4 MB.
+System memory in use after: 213.5 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2550.
+Total: 4.066875 ms (FindLiveObjects: 0.175083 ms CreateObjectMapping: 0.041000 ms MarkObjects: 3.816542 ms  DeleteObjects: 0.033334 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 274.662215 seconds.
+  path: Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg
+  artifactKey: Guid(8bd47da460b714b469880cb01001a18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg using Guid(8bd47da460b714b469880cb01001a18d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6222ba0fdac7c43259bda940a056e4d9') in 0.111778 seconds
+  Import took 0.115474 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.005824 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.65 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.452 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.58 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 213.7 MB.
+System memory in use after: 213.8 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2554.
+Total: 3.951375 ms (FindLiveObjects: 0.169041 ms CreateObjectMapping: 0.041708 ms MarkObjects: 3.715125 ms  DeleteObjects: 0.024083 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 127.789431 seconds.
+  path: Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg
+  artifactKey: Guid(c6b1e4491dcc9de4dad8102c76c2b05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Audio/BGM_PixelRPG.ogg using Guid(c6b1e4491dcc9de4dad8102c76c2b05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9897e6d550c8db4f735e3a10b4adae5') in 0.106722 seconds
+  Import took 0.109871 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001491 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.65 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.355 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 213.9 MB.
+System memory in use after: 214.0 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2558.
+Total: 3.960875 ms (FindLiveObjects: 0.175083 ms CreateObjectMapping: 0.041166 ms MarkObjects: 3.720083 ms  DeleteObjects: 0.023375 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 227.542606 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '671296c8166ee1cac4ea885e4802649a') in 0.018538 seconds
+  Import took 0.022222 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.006681 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '671296c8166ee1cac4ea885e4802649a') in 0.001468 seconds
+  Import took 0.004406 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.509649 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Menu.unity
+  artifactKey: Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Menu.unity using Guid(f77cdae477be1604d8fcc345017290e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94e095b7a8ddfbeec9c56beb877a7309') in 0.001639 seconds
+  Import took 0.006605 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.004080 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.66 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.638 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.67 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 214.3 MB.
+System memory in use after: 214.4 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2561.
+Total: 4.529709 ms (FindLiveObjects: 0.248709 ms CreateObjectMapping: 0.045625 ms MarkObjects: 4.198042 ms  DeleteObjects: 0.035583 ms)
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.53 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 175.3 MB.
+System memory in use after: 175.4 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2561.
+Total: 3.896209 ms (FindLiveObjects: 0.201958 ms CreateObjectMapping: 0.042458 ms MarkObjects: 3.629209 ms  DeleteObjects: 0.021541 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001836 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.379 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.63 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 214.6 MB.
+System memory in use after: 214.7 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2564.
+Total: 3.919417 ms (FindLiveObjects: 0.174291 ms CreateObjectMapping: 0.039750 ms MarkObjects: 3.673625 ms  DeleteObjects: 0.030625 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001657 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.70 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.515 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.80 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2028 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 214.8 MB.
+System memory in use after: 214.9 MB.
+
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 2567.
+Total: 4.850167 ms (FindLiveObjects: 0.275125 ms CreateObjectMapping: 0.046708 ms MarkObjects: 4.494209 ms  DeleteObjects: 0.032584 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 1621.140586 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Erfolg.unity
+  artifactKey: Guid(ed1d1353a660842b3bddba7881d3b92b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Erfolg.unity using Guid(ed1d1353a660842b3bddba7881d3b92b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '71a7662f1be8bc3692d6f63fa5f5621b') in 0.019930 seconds
+  Import took 0.022957 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001091 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/Erfolg.unity
+  artifactKey: Guid(ed1d1353a660842b3bddba7881d3b92b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/Erfolg.unity using Guid(ed1d1353a660842b3bddba7881d3b92b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '71a7662f1be8bc3692d6f63fa5f5621b') in 0.001172 seconds
+  Import took 0.003834 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 81.268500 seconds.
+  path: Assets/Creator Kit - RPG/Scenes/First.unity
+  artifactKey: Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Creator Kit - RPG/Scenes/First.unity using Guid(94cc12f00d5da477294019c7bb39efa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4981d24008dd187c0872c8132fe85bf') in 0.001012 seconds
+  Import took 0.003882 seconds .
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.29 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 176.0 MB.
+System memory in use after: 176.1 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 2567.
+Total: 4.396292 ms (FindLiveObjects: 0.251333 ms CreateObjectMapping: 0.040333 ms MarkObjects: 4.070917 ms  DeleteObjects: 0.030583 ms)
 
