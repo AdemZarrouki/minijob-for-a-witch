@@ -287,8 +287,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 554.9812, y: -929}
-  m_SizeDelta: {x: 529.2599, y: 166.0834}
+  m_AnchoredPosition: {x: 286, y: -333}
+  m_SizeDelta: {x: 111.79, y: 33.764}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &440556642
 MonoBehaviour:
@@ -432,8 +432,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 28.0029, y: -10.5452}
-  m_SizeDelta: {x: 494.1894, y: 115.3923}
+  m_AnchoredPosition: {x: 29.3481, y: -13.3685}
+  m_SizeDelta: {x: 206.9209, y: 57.2672}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &464008362
 MonoBehaviour:
@@ -563,8 +563,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -72.46811, y: 239}
-  m_SizeDelta: {x: 590.452, y: 154.7852}
+  m_AnchoredPosition: {x: 108, y: 24.556}
+  m_SizeDelta: {x: 81.7153, y: -26.4355}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &524741489
 MonoBehaviour:
@@ -588,7 +588,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 35
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -644,8 +644,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 28.0029, y: 172.7594}
-  m_SizeDelta: {x: 494.1894, y: 115.3923}
+  m_AnchoredPosition: {x: 29.3481, y: 27.230904}
+  m_SizeDelta: {x: 206.9209, y: 57.2672}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &535401591
 MonoBehaviour:
@@ -775,8 +775,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -7, y: -7}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1, y: -0.000030517578}
+  m_SizeDelta: {x: 0.000015259, y: 0.000041962}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &734896498
 MonoBehaviour:
@@ -800,7 +800,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: c1b94c93cb93f3c4e8c25762bd5e47ad, type: 3}
-    m_FontSize: 100
+    m_FontSize: 22
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -854,8 +854,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -58, y: -466}
-  m_SizeDelta: {x: 590.452, y: 154.7852}
+  m_AnchoredPosition: {x: 547, y: -209.82}
+  m_SizeDelta: {x: 81.7153, y: -26.4355}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &759243549
 MonoBehaviour:
@@ -879,7 +879,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 35
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -933,8 +933,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -146, y: -682}
-  m_SizeDelta: {x: 620.5847, y: 217.0707}
+  m_AnchoredPosition: {x: 530, y: -268}
+  m_SizeDelta: {x: 163.3274, y: 62.6752}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &993170979
 MonoBehaviour:
@@ -958,7 +958,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 22
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 1
@@ -968,7 +968,7 @@ MonoBehaviour:
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
-    m_LineSpacing: 1.5
+    m_LineSpacing: 1
   m_Text: 'Creator Kit - RPG
 
     Gizmos'
@@ -1039,7 +1039,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 30
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -1093,8 +1093,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 136.14368, y: -134.82153}
-  m_SizeDelta: {x: 1209.6364, y: 840.4307}
+  m_AnchoredPosition: {x: 163, y: -151.06}
+  m_SizeDelta: {x: 323.1856, y: 277.67}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1081304505
 MonoBehaviour:
@@ -1118,7 +1118,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 45
+    m_FontSize: 20
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 0
@@ -1128,7 +1128,7 @@ MonoBehaviour:
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
-    m_LineSpacing: 1.5
+    m_LineSpacing: 1
   m_Text: "1. Dialog mit der Hexe\n2. 5 \xC4pfel in einem Apfelwald zu sammeln.\n3.
     Mit einem Bauer reden, Mais sammeln. \n4. Ein Gewand vom Seil abholen, um das
     Schwein zu fangen\n5. das Schwein finden und zur Hexe bringen\n6. Schwein essen
@@ -1200,7 +1200,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 30
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -1412,8 +1412,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1119.6562, y: -192.193}
-  m_SizeDelta: {x: 857.1983, y: 955.1682}
+  m_AnchoredPosition: {x: 513, y: -122}
+  m_SizeDelta: {x: 225.6, y: 275.7874}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1231307989
 MonoBehaviour:
@@ -1437,7 +1437,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 22
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 2
@@ -1447,7 +1447,7 @@ MonoBehaviour:
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
-    m_LineSpacing: 1.5
+    m_LineSpacing: 1
   m_Text: 'Adem Zarrouki
 
     Rasika Kulkarni
@@ -1505,8 +1505,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 28.0029, y: 79.2309}
-  m_SizeDelta: {x: 494.1894, y: 115.3923}
+  m_AnchoredPosition: {x: 29.3481, y: 6}
+  m_SizeDelta: {x: 206.9209, y: 57.2672}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1285608996
 MonoBehaviour:
@@ -1843,7 +1843,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -11, y: -0.625}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1349622183
@@ -1892,8 +1892,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1106, y: 245}
-  m_SizeDelta: {x: 590.452, y: 154.7852}
+  m_AnchoredPosition: {x: 501, y: 24.556}
+  m_SizeDelta: {x: 81.7153, y: -26.4355}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1430822249
 MonoBehaviour:
@@ -1917,7 +1917,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 35
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
@@ -2109,8 +2109,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -0.0000076293945, y: -0.000024795532}
+  m_SizeDelta: {x: -0.000015259, y: 0.000068665}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2122802556
 MonoBehaviour:
@@ -2134,7 +2134,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 49018cea25dad4cdc90bd27db1d6246a, type: 3}
-    m_FontSize: 55
+    m_FontSize: 30
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
